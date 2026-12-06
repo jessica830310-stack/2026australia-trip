@@ -1,0 +1,1989 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 澳洲夏日聖誕之旅 | 布里斯本・黃金海岸・雪梨</title>
+  <!-- 載入 Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- 載入 Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <!-- 載入 Font Awesome 圖示庫 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif'],
+          },
+          colors: {
+            eucalyptus: {
+              50: '#f2f8f5',
+              100: '#deeee7',
+              200: '#beddd0',
+              500: '#2f7a62',
+              600: '#23614e',
+              700: '#1c4e3f',
+              800: '#173f33',
+            },
+            ocean: {
+              50: '#eff8ff',
+              100: '#dbeffe',
+              200: '#bfe3fd',
+              500: '#0284c7',
+              600: '#0369a1',
+              700: '#075985',
+              900: '#0c4a6e',
+            },
+            sand: {
+              50: '#fdfbf7',
+              100: '#f8f2e6',
+              200: '#efe2c8',
+              400: '#d8b074',
+              500: '#c48f48',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background-color: #fdfbf7;
+      color: #1e293b;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    @keyframes modalPopIn {
+      from {
+        opacity: 0;
+        transform: scale(0.94) translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+    .modal-animate {
+      animation: modalPopIn 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    @keyframes routeFlow {
+      to {
+        stroke-dashoffset: -28;
+      }
+    }
+    .gmaps-route-flow {
+      animation: routeFlow 1.8s linear infinite;
+    }
+    @keyframes twinkleStar {
+      0%, 100% { opacity: 0.4; transform: scale(0.95); }
+      50% { opacity: 1; transform: scale(1.12); }
+    }
+    .star-twinkle {
+      animation: twinkleStar 3s ease-in-out infinite;
+    }
+    .star-twinkle-delay {
+      animation: twinkleStar 3.6s ease-in-out 1.2s infinite;
+    }
+    .gmap-pin-group {
+      cursor: pointer;
+      transition: transform 0.18s ease;
+    }
+    .gmap-pin-group:hover {
+      filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.28));
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-sky-200 selection:text-ocean-900">
+
+  <!-- =========================================================
+       頂部 Hero 封面：加大高度與上下分層構圖，確保文字完全不遮擋下方全景插畫
+       ========================================================= -->
+  <header class="relative overflow-hidden bg-gradient-to-b from-[#166696] via-[#3494d0] via-60% to-[#84c5f8] text-white shadow-xl">
+    <!-- 碧海藍天陽光光暈 -->
+    <div class="pointer-events-none absolute -top-24 right-1/4 h-96 w-96 rounded-full bg-white/30 blur-3xl"></div>
+    <div class="pointer-events-none absolute top-10 -left-20 h-80 w-80 rounded-full bg-sky-100/20 blur-3xl"></div>
+
+    <!-- 客製化澳洲地標（卡通袋鼠母子、卡通無尾熊、歌劇院、港灣大橋、黃金沙灘）+ 聖誕樹全景插畫背景層 -->
+    <svg class="pointer-events-none absolute inset-0 h-full w-full object-cover" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <radialGradient id="summerBlueSunGlow" cx="76%" cy="22%" r="34%">
+          <stop offset="0%" stop-color="#ffffff" stop-opacity="0.48" />
+          <stop offset="50%" stop-color="#e0f2fe" stop-opacity="0.2" />
+          <stop offset="100%" stop-color="#90caf9" stop-opacity="0" />
+        </radialGradient>
+        <linearGradient id="blueHarbourWater" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#0284c7" stop-opacity="0.55" />
+          <stop offset="100%" stop-color="#0369a1" stop-opacity="0.78" />
+        </linearGradient>
+        <linearGradient id="goldenBeachSand" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#fde68a" stop-opacity="0.92" />
+          <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.88" />
+        </linearGradient>
+      </defs>
+
+      <!-- 盛夏晴空光暈 -->
+      <circle cx="1095" cy="120" r="250" fill="url(#summerBlueSunGlow)" />
+
+      <!-- 頂部聖誕燈串 (Festive Fairy Lights) -->
+      <path d="M0,16 Q240,50 480,20 T960,22 T1440,14" fill="none" stroke="rgba(255,255,255,0.34)" stroke-width="1.5" />
+      <g class="star-twinkle">
+        <circle cx="120" cy="31" r="3.5" fill="#fde047" />
+        <circle cx="240" cy="36" r="3.5" fill="#fb7185" />
+        <circle cx="360" cy="30" r="3.5" fill="#6ee7b7" />
+        <circle cx="620" cy="32" r="3.5" fill="#fde047" />
+        <circle cx="760" cy="35" r="3.5" fill="#fb7185" />
+        <circle cx="890" cy="26" r="3.5" fill="#ffffff" />
+        <circle cx="1180" cy="29" r="3.5" fill="#fde047" />
+        <circle cx="1320" cy="22" r="3.5" fill="#fb7185" />
+      </g>
+
+      <!-- 遠景輕柔白雲（位於中層天空，營造層次感） -->
+      <g fill="rgba(255,255,255,0.22)">
+        <path d="M360,268 Q375,248 400,254 Q418,238 442,250 Q462,250 468,268 Z" />
+        <path d="M880,248 Q898,228 922,235 Q942,220 965,232 Q986,232 992,248 Z" />
+      </g>
+
+      <!-- 遠景：雪梨港灣大橋 (Sydney Harbour Bridge) -->
+      <g opacity="0.45" stroke="#ffffff" fill="none">
+        <path d="M735,475 Q935,280 1135,475" stroke-width="5.5" />
+        <path d="M760,475 Q935,310 1110,475" stroke-width="2.8" />
+        <line x1="705" y1="430" x2="1165" y2="430" stroke-width="4" />
+        <rect x="737" y="390" width="22" height="85" fill="#ffffff" stroke="none" />
+        <rect x="1111" y="390" width="22" height="85" fill="#ffffff" stroke="none" />
+        <line x1="800" y1="365" x2="800" y2="430" stroke-width="2" />
+        <line x1="845" y1="335" x2="845" y2="430" stroke-width="2" />
+        <line x1="890" y1="312" x2="890" y2="430" stroke-width="2" />
+        <line x1="935" y1="305" x2="935" y2="430" stroke-width="2" />
+        <line x1="980" y1="312" x2="980" y2="430" stroke-width="2" />
+        <line x1="1025" y1="335" x2="1025" y2="430" stroke-width="2" />
+        <line x1="1070" y1="365" x2="1070" y2="430" stroke-width="2" />
+      </g>
+
+      <!-- 雪梨歌劇院經典白帆輪廓 (Sydney Opera House) -->
+      <g opacity="0.58" fill="#ffffff">
+        <path d="M980,475 Q1002,380 1042,374 Q1026,425 1030,475 Z" />
+        <path d="M1022,475 Q1050,352 1098,346 Q1076,412 1082,475 Z" />
+        <path d="M1070,475 Q1098,378 1138,374 Q1120,425 1126,475 Z" />
+        <path d="M1118,475 Q1138,408 1168,405 Q1156,440 1160,475 Z" />
+        <rect x="965" y="472" width="220" height="8" rx="3" fill="#e0f2fe" />
+      </g>
+
+      <!-- 碧藍港灣海水層與白浪花 -->
+      <path d="M0,455 Q360,435 720,455 T1440,450 L1440,560 L0,560 Z" fill="url(#blueHarbourWater)" />
+      <path d="M0,468 Q360,450 720,468 T1440,462" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="2.5" stroke-dasharray="18,12" />
+
+      <!-- 黃金海岸＆雪梨金色沙灘前景 -->
+      <path d="M0,488 Q420,462 880,486 T1440,476 L1440,560 L0,560 Z" fill="url(#goldenBeachSand)" />
+      <path d="M0,488 Q420,462 880,486 T1440,476" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.75" />
+
+      <!-- 左側：黃金海岸搖曳椰子樹 & 衝浪聖誕樹 -->
+      <g transform="translate(80, 315)">
+        <!-- 椰子樹幹 -->
+        <path d="M55,175 Q42,105 68,42" fill="none" stroke="#92400e" stroke-width="9" stroke-linecap="round" />
+        <path d="M55,175 Q42,105 68,42" fill="none" stroke="#b45309" stroke-width="5" stroke-linecap="round" stroke-dasharray="6,8" />
+        <!-- 椰子樹葉 -->
+        <g transform="translate(68, 42)" fill="#15803d" stroke="#ffffff" stroke-width="1">
+          <path d="M0,0 Q-38,-18 -58,12 Q-28,4 0,0 Z" />
+          <path d="M0,0 Q-25,-38 -52,-25 Q-22,-18 0,0 Z" />
+          <path d="M0,0 Q28,-36 55,-20 Q24,-14 0,0 Z" />
+          <path d="M0,0 Q42,-12 60,18 Q28,6 0,0 Z" />
+          <path d="M0,0 Q5,25 -15,42 Q-4,18 0,0 Z" />
+        </g>
+
+        <!-- 沙灘聖誕樹與禮物盒 -->
+        <g transform="translate(115, 72)">
+          <rect x="28" y="88" width="12" height="16" rx="2" fill="#78350f" />
+          <polygon points="34,8 6,46 62,46" fill="#10b981" stroke="#ffffff" stroke-width="1.3" />
+          <polygon points="34,28 2,68 66,68" fill="#059669" stroke="#ffffff" stroke-width="1.3" />
+          <polygon points="34,48 -2,90 70,90" fill="#047857" stroke="#ffffff" stroke-width="1.3" />
+          <!-- 樹頂星星 -->
+          <polygon points="34,-2 37,5 45,6 39,11 41,19 34,15 27,19 29,11 23,6 31,5" fill="#fde047" stroke="#ffffff" stroke-width="1" />
+          <!-- 聖誕彩球 -->
+          <circle cx="24" cy="38" r="3" fill="#fb7185" />
+          <circle cx="44" cy="42" r="3" fill="#fde047" />
+          <circle cx="18" cy="60" r="3.2" fill="#38bdf8" />
+          <circle cx="48" cy="62" r="3.2" fill="#fb7185" />
+          <circle cx="26" cy="80" r="3.5" fill="#fde047" />
+          <circle cx="44" cy="78" r="3.5" fill="#ffffff" />
+          <!-- 禮物盒 -->
+          <rect x="4" y="92" width="16" height="13" rx="2" fill="#f43f5e" stroke="#ffffff" stroke-width="1" />
+          <line x1="12" y1="92" x2="12" y2="105" stroke="#fde047" stroke-width="2" />
+          <rect x="46" y="94" width="15" height="11" rx="2" fill="#38bdf8" stroke="#ffffff" stroke-width="1" />
+          <line x1="53.5" y1="94" x2="53.5" y2="105" stroke="#ffffff" stroke-width="2" />
+        </g>
+
+        <!-- 插在沙灘上的聖誕衝浪板 -->
+        <g transform="translate(205, 115) rotate(14)">
+          <ellipse cx="10" cy="34" rx="10" ry="34" fill="#ffffff" stroke="#0284c7" stroke-width="2" />
+          <path d="M10,2 L10,66" stroke="#f43f5e" stroke-width="3.5" />
+          <path d="M2,24 Q10,20 18,24" fill="none" stroke="#10b981" stroke-width="2.5" />
+        </g>
+      </g>
+
+      <!-- 中央前景：超萌卡通袋鼠母子插畫（第 1 & 第 2 隻袋鼠） -->
+      <g transform="translate(460, 368) scale(1.12)" opacity="0.98">
+        <!-- 地面草叢與陰影 -->
+        <ellipse cx="78" cy="116" rx="52" ry="7" fill="rgba(180, 83, 9, 0.25)" />
+        <!-- 蓬鬆粗壯的卡通長尾巴 -->
+        <path d="M52,96 Q14,104 6,84 Q4,76 14,78 Q28,88 54,82 Z" fill="#d97706" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" />
+        <!-- 卡通圓潤身體 -->
+        <ellipse cx="72" cy="82" rx="22" ry="28" transform="rotate(-8 72 82)" fill="#f59e0b" stroke="#ffffff" stroke-width="1.6" />
+        <!-- 奶油色肚肚 -->
+        <ellipse cx="78" cy="84" rx="14" ry="20" transform="rotate(-8 78 84)" fill="#fef3c7" />
+        <!-- 育兒袋口袋線 -->
+        <path d="M67,82 Q78,89 90,82" fill="none" stroke="#d97706" stroke-width="2" stroke-linecap="round" />
+        <!-- 育兒袋裡探出頭的超萌小袋鼠 (Joey - 第 2 隻袋鼠) -->
+        <g transform="translate(79, 72)">
+          <ellipse cx="-4" cy="-10" rx="2.5" ry="6" transform="rotate(-15 -4 -10)" fill="#f59e0b" stroke="#ffffff" stroke-width="1" />
+          <ellipse cx="4" cy="-10" rx="2.5" ry="6" transform="rotate(15 4 -10)" fill="#f59e0b" stroke="#ffffff" stroke-width="1" />
+          <circle cx="0" cy="-2" r="7.5" fill="#fbbf24" stroke="#ffffff" stroke-width="1.2" />
+          <circle cx="-2.5" cy="-3" r="1.2" fill="#1e293b" />
+          <circle cx="2.5" cy="-3" r="1.2" fill="#1e293b" />
+          <ellipse cx="0" cy="0" rx="1.8" ry="1.2" fill="#78350f" />
+          <circle cx="-4.5" cy="-0.5" r="1.5" fill="#fda4af" opacity="0.85" />
+          <circle cx="4.5" cy="-0.5" r="1.5" fill="#fda4af" opacity="0.85" />
+        </g>
+        <!-- 可愛大腳丫 -->
+        <ellipse cx="64" cy="112" rx="12" ry="4.5" fill="#d97706" stroke="#ffffff" stroke-width="1.3" />
+        <ellipse cx="84" cy="113" rx="13" ry="4.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.3" />
+        <!-- 揮手的小前爪 -->
+        <path d="M88,66 Q102,60 104,67 Q100,72 87,72 Z" fill="#f59e0b" stroke="#ffffff" stroke-width="1.3" />
+        <!-- 袋鼠長耳朵 -->
+        <ellipse cx="64" cy="24" rx="4.5" ry="13" transform="rotate(-22 64 24)" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5" />
+        <ellipse cx="64" cy="24" rx="2" ry="8" transform="rotate(-22 64 24)" fill="#fda4af" />
+        <ellipse cx="82" cy="23" rx="4.5" ry="13" transform="rotate(16 82 23)" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5" />
+        <ellipse cx="82" cy="23" rx="2" ry="8" transform="rotate(16 82 23)" fill="#fda4af" />
+        <!-- 圓滾滾卡通臉蛋 -->
+        <ellipse cx="75" cy="44" rx="17" ry="14" fill="#fbbf24" stroke="#ffffff" stroke-width="1.6" />
+        <!-- 奶油色小嘴巴周圍 -->
+        <ellipse cx="81" cy="48" rx="9" ry="6.5" fill="#fef3c7" />
+        <!-- 閃亮水汪汪大眼睛 -->
+        <circle cx="71" cy="41" r="2.6" fill="#1e293b" />
+        <circle cx="70.2" cy="40" r="0.9" fill="#ffffff" />
+        <circle cx="85" cy="41" r="2.6" fill="#1e293b" />
+        <circle cx="84.2" cy="40" r="0.9" fill="#ffffff" />
+        <!-- 可愛小黑鼻與微笑嘴巴 -->
+        <ellipse cx="80" cy="45.5" rx="2.5" ry="1.8" fill="#78350f" />
+        <path d="M77,49 Q80,52 83,49" fill="none" stroke="#78350f" stroke-width="1.4" stroke-linecap="round" />
+        <!-- 粉嫩腮紅 -->
+        <ellipse cx="67" cy="46" rx="3" ry="1.8" fill="#fb7185" opacity="0.75" />
+        <ellipse cx="89" cy="46" rx="2.6" ry="1.6" fill="#fb7185" opacity="0.75" />
+        <!-- 聖誕帽 -->
+        <path d="M62,33 Q73,12 91,29 Z" fill="#f43f5e" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round" />
+        <rect x="60" y="30" width="28" height="5.5" rx="2.8" fill="#ffffff" />
+        <circle cx="92" cy="29" r="4.2" fill="#ffffff" />
+      </g>
+
+      <!-- 中右側沙灘：2 隻戴著聖誕拳擊手套可愛打架的袋鼠（第 3 & 第 4 隻袋鼠） -->
+      <g transform="translate(655, 376) scale(1.06)" opacity="0.98">
+        <!-- 沙灘陰影 -->
+        <ellipse cx="115" cy="116" rx="92" ry="7" fill="rgba(180, 83, 9, 0.25)" />
+
+        <!-- 左邊打架袋鼠（朝右出拳） -->
+        <g transform="translate(0, 0)">
+          <!-- 長尾巴支撐地面 -->
+          <path d="M46,96 Q10,108 4,90 Q2,82 12,84 Q26,92 48,84 Z" fill="#d97706" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" />
+          <!-- 身體前傾打拳姿勢 -->
+          <ellipse cx="64" cy="80" rx="20" ry="26" transform="rotate(10 64 80)" fill="#f59e0b" stroke="#ffffff" stroke-width="1.6" />
+          <ellipse cx="71" cy="82" rx="12" ry="18" transform="rotate(10 71 82)" fill="#fef3c7" />
+          <!-- 跳躍踢腿腳丫 -->
+          <ellipse cx="55" cy="111" rx="12" ry="4.5" fill="#d97706" stroke="#ffffff" stroke-width="1.3" />
+          <ellipse cx="84" cy="102" rx="12" ry="4.5" transform="rotate(-24 84 102)" fill="#f59e0b" stroke="#ffffff" stroke-width="1.3" />
+          <!-- 長耳朵 -->
+          <ellipse cx="58" cy="25" rx="4.2" ry="12" transform="rotate(-18 58 25)" fill="#f59e0b" stroke="#ffffff" stroke-width="1.4" />
+          <ellipse cx="75" cy="24" rx="4.2" ry="12" transform="rotate(18 75 24)" fill="#f59e0b" stroke="#ffffff" stroke-width="1.4" />
+          <!-- 卡通臉蛋（認真鼓腮幫表情） -->
+          <ellipse cx="68" cy="44" rx="16" ry="13.5" fill="#fbbf24" stroke="#ffffff" stroke-width="1.6" />
+          <ellipse cx="75" cy="48" rx="8.5" ry="6" fill="#fef3c7" />
+          <circle cx="66" cy="41" r="2.4" fill="#1e293b" />
+          <circle cx="78" cy="41" r="2.4" fill="#1e293b" />
+          <line x1="63" y1="37" x2="69" y2="39" stroke="#78350f" stroke-width="1.5" stroke-linecap="round" />
+          <line x1="81" y1="37" x2="75" y2="39" stroke="#78350f" stroke-width="1.5" stroke-linecap="round" />
+          <ellipse cx="74" cy="45.5" rx="2.3" ry="1.6" fill="#78350f" />
+          <ellipse cx="62" cy="46" rx="2.8" ry="1.7" fill="#fb7185" opacity="0.8" />
+          <!-- 聖誕帽 -->
+          <path d="M55,33 Q67,13 83,30 Z" fill="#f43f5e" stroke="#ffffff" stroke-width="1.3" />
+          <rect x="53" y="30" width="26" height="5" rx="2.5" fill="#ffffff" />
+          <circle cx="84" cy="29" r="4" fill="#ffffff" />
+          <!-- 紅色拳擊手套出拳！ -->
+          <path d="M78,68 L102,62" stroke="#f59e0b" stroke-width="7" stroke-linecap="round" />
+          <circle cx="106" cy="61" r="8.5" fill="#ef4444" stroke="#ffffff" stroke-width="1.5" />
+          <rect x="96" y="56" width="4" height="10" rx="2" fill="#ffffff" />
+        </g>
+
+        <!-- 中央可愛「POW!」碰撞小火花 -->
+        <g transform="translate(116, 62)">
+          <polygon points="0,-13 3,-4 12,-6 6,1 13,8 3,6 0,14 -3,6 -13,8 -6,1 -12,-6 -3,-4" fill="#fde047" stroke="#ffffff" stroke-width="1.2" />
+          <circle cx="0" cy="0" r="3" fill="#f43f5e" />
+        </g>
+
+        <!-- 右邊打架袋鼠（朝左迎戰） -->
+        <g transform="translate(230, 0) scale(-1, 1)">
+          <!-- 長尾巴支撐地面 -->
+          <path d="M46,96 Q10,108 4,90 Q2,82 12,84 Q26,92 48,84 Z" fill="#d97706" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" />
+          <!-- 身體 -->
+          <ellipse cx="64" cy="80" rx="20" ry="26" transform="rotate(10 64 80)" fill="#f59e0b" stroke="#ffffff" stroke-width="1.6" />
+          <ellipse cx="71" cy="82" rx="12" ry="18" transform="rotate(10 71 82)" fill="#fef3c7" />
+          <!-- 跳躍腳丫 -->
+          <ellipse cx="55" cy="111" rx="12" ry="4.5" fill="#d97706" stroke="#ffffff" stroke-width="1.3" />
+          <ellipse cx="84" cy="100" rx="12" ry="4.5" transform="rotate(-20 84 100)" fill="#f59e0b" stroke="#ffffff" stroke-width="1.3" />
+          <!-- 長耳朵 -->
+          <ellipse cx="58" cy="25" rx="4.2" ry="12" transform="rotate(-18 58 25)" fill="#f59e0b" stroke="#ffffff" stroke-width="1.4" />
+          <ellipse cx="75" cy="24" rx="4.2" ry="12" transform="rotate(18 75 24)" fill="#f59e0b" stroke="#ffffff" stroke-width="1.4" />
+          <!-- 卡通臉蛋 -->
+          <ellipse cx="68" cy="44" rx="16" ry="13.5" fill="#fbbf24" stroke="#ffffff" stroke-width="1.6" />
+          <ellipse cx="75" cy="48" rx="8.5" ry="6" fill="#fef3c7" />
+          <circle cx="66" cy="41" r="2.4" fill="#1e293b" />
+          <circle cx="78" cy="41" r="2.4" fill="#1e293b" />
+          <line x1="63" y1="37" x2="69" y2="39" stroke="#78350f" stroke-width="1.5" stroke-linecap="round" />
+          <line x1="81" y1="37" x2="75" y2="39" stroke="#78350f" stroke-width="1.5" stroke-linecap="round" />
+          <ellipse cx="74" cy="45.5" rx="2.3" ry="1.6" fill="#78350f" />
+          <ellipse cx="62" cy="46" rx="2.8" ry="1.7" fill="#fb7185" opacity="0.8" />
+          <!-- 聖誕綠帽子 -->
+          <path d="M55,33 Q67,13 83,30 Z" fill="#10b981" stroke="#ffffff" stroke-width="1.3" />
+          <rect x="53" y="30" width="26" height="5" rx="2.5" fill="#ffffff" />
+          <circle cx="84" cy="29" r="4" fill="#ffffff" />
+          <!-- 紅色拳擊手套出拳！ -->
+          <path d="M78,72 L100,67" stroke="#f59e0b" stroke-width="7" stroke-linecap="round" />
+          <circle cx="104" cy="66" r="8.5" fill="#ef4444" stroke="#ffffff" stroke-width="1.5" />
+          <rect x="94" y="61" width="4" height="10" rx="2" fill="#ffffff" />
+        </g>
+      </g>
+
+      <!-- 右下角沙灘：2 隻超萌卡通聖誕無尾熊好朋友（無多餘樹幹與綠圓葉背景） -->
+      <g transform="translate(1185, 365) scale(1.14)" opacity="0.98">
+        <!-- 沙灘陰影 -->
+        <ellipse cx="105" cy="122" rx="68" ry="7" fill="rgba(180, 83, 9, 0.25)" />
+
+        <!-- 第 1 隻無尾熊（左邊大無尾熊） -->
+        <g transform="translate(0, 0)">
+          <ellipse cx="75" cy="96" rx="21" ry="25" fill="#94a3b8" stroke="#ffffff" stroke-width="1.5" />
+          <ellipse cx="75" cy="98" rx="12" ry="16" fill="#f1f5f9" />
+          <ellipse cx="60" cy="118" rx="10" ry="5.5" fill="#94a3b8" stroke="#ffffff" stroke-width="1.3" />
+          <ellipse cx="90" cy="118" rx="10" ry="5.5" fill="#94a3b8" stroke="#ffffff" stroke-width="1.3" />
+          <!-- 毛茸茸大耳朵 -->
+          <circle cx="51" cy="58" r="12" fill="#94a3b8" stroke="#ffffff" stroke-width="1.5" />
+          <circle cx="51" cy="58" r="7" fill="#f1f5f9" />
+          <circle cx="99" cy="58" r="12" fill="#94a3b8" stroke="#ffffff" stroke-width="1.5" />
+          <circle cx="99" cy="58" r="7" fill="#f1f5f9" />
+          <!-- 圓圓腦袋 -->
+          <circle cx="75" cy="64" r="20" fill="#cbd5e1" stroke="#ffffff" stroke-width="1.5" />
+          <circle cx="66" cy="60" r="2.4" fill="#1e293b" />
+          <circle cx="65.3" cy="59.2" r="0.8" fill="#ffffff" />
+          <circle cx="84" cy="60" r="2.4" fill="#1e293b" />
+          <circle cx="83.3" cy="59.2" r="0.8" fill="#ffffff" />
+          <ellipse cx="61" cy="65" rx="2.8" ry="1.7" fill="#fda4af" opacity="0.85" />
+          <ellipse cx="89" cy="65" rx="2.8" ry="1.7" fill="#fda4af" opacity="0.85" />
+          <ellipse cx="75" cy="67" rx="5" ry="7" fill="#334155" />
+          <!-- 聖誕帽 -->
+          <path d="M58,48 Q75,18 98,44 Z" fill="#f43f5e" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round" />
+          <rect x="56" y="44" width="36" height="5.5" rx="2.8" fill="#ffffff" />
+          <circle cx="100" cy="43" r="4.8" fill="#ffffff" />
+        </g>
+
+        <!-- 第 2 隻無尾熊（右邊小無尾熊依偎在旁） -->
+        <g transform="translate(82, 22) scale(0.82)">
+          <ellipse cx="75" cy="96" rx="21" ry="25" fill="#94a3b8" stroke="#ffffff" stroke-width="1.6" />
+          <ellipse cx="75" cy="98" rx="12" ry="16" fill="#f1f5f9" />
+          <ellipse cx="60" cy="118" rx="10" ry="5.5" fill="#94a3b8" stroke="#ffffff" stroke-width="1.4" />
+          <ellipse cx="90" cy="118" rx="10" ry="5.5" fill="#94a3b8" stroke="#ffffff" stroke-width="1.4" />
+          <!-- 毛茸茸大耳朵 -->
+          <circle cx="51" cy="58" r="12" fill="#94a3b8" stroke="#ffffff" stroke-width="1.6" />
+          <circle cx="51" cy="58" r="7" fill="#f1f5f9" />
+          <circle cx="99" cy="58" r="12" fill="#94a3b8" stroke="#ffffff" stroke-width="1.6" />
+          <circle cx="99" cy="58" r="7" fill="#f1f5f9" />
+          <!-- 圓圓腦袋 -->
+          <circle cx="75" cy="64" r="20" fill="#cbd5e1" stroke="#ffffff" stroke-width="1.6" />
+          <!-- 開心笑眼 -->
+          <path d="M62,60 Q66,56 70,60" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round" />
+          <path d="M80,60 Q84,56 88,60" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round" />
+          <ellipse cx="61" cy="65" rx="3" ry="1.8" fill="#fda4af" opacity="0.85" />
+          <ellipse cx="89" cy="65" rx="3" ry="1.8" fill="#fda4af" opacity="0.85" />
+          <ellipse cx="75" cy="67" rx="5" ry="7" fill="#334155" />
+          <!-- 聖誕帽 -->
+          <path d="M58,48 Q75,18 98,44 Z" fill="#10b981" stroke="#ffffff" stroke-width="1.4" stroke-linejoin="round" />
+          <rect x="56" y="44" width="36" height="5.5" rx="2.8" fill="#ffffff" />
+          <circle cx="100" cy="43" r="4.8" fill="#ffffff" />
+        </g>
+      </g>
+    </svg>
+
+    <!-- 封面前景內容：加大底部留白 (pb-48 sm:pb-64 lg:pb-72)，讓文字與插畫完全上下分層、互不遮擋 -->
+    <div class="relative mx-auto max-w-6xl px-4 pt-6 pb-48 sm:px-6 sm:pt-8 sm:pb-64 lg:px-8 lg:pb-72">
+      <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-start">
+        <!-- 左上方徽章、主標題與雙時區時鐘區 -->
+        <div class="max-w-xl">
+          <span class="inline-flex items-center gap-2 rounded-full border border-white/30 bg-sky-950/25 px-3 py-1 text-xs font-bold tracking-wider text-white backdrop-blur-md">
+            <i class="fa-solid fa-sleigh text-rose-300"></i>
+            <span>2026 SUMMER CHRISTMAS IN AUSTRALIA</span>
+          </span>
+
+          <h1 class="mt-2.5 text-2xl font-extrabold tracking-tight drop-shadow-sm sm:text-4xl">
+            澳洲夏日聖誕之旅
+          </h1>
+          <p class="mt-1.5 flex flex-wrap items-center gap-1.5 text-sm font-semibold text-white drop-shadow-2xs sm:text-base">
+            <span><i class="fa-solid fa-location-dot mr-1 text-rose-300"></i>布里斯本 Brisbane</span>
+            <span class="opacity-65">•</span>
+            <span>黃金海岸 Gold Coast</span>
+            <span class="opacity-65">•</span>
+            <span>雪梨 Sydney</span>
+          </p>
+          <p class="mt-1.5 text-xs font-medium leading-relaxed text-white/95 drop-shadow-2xs sm:text-sm">
+            陽光、沙灘、袋鼠與無尾熊！一起飛往南半球迎接最閃耀的盛夏聖誕假期！
+          </p>
+
+          <!-- 雙時區即時當地時間膠囊（緊湊排列在左上方） -->
+          <div class="mt-2.5 flex flex-wrap items-center gap-2 text-xs">
+            <div class="inline-flex items-center gap-1.5 rounded-xl border border-white/25 bg-sky-950/35 px-2.5 py-1 backdrop-blur-md">
+              <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              <span class="text-white/85">布里斯本 (AEST):</span>
+              <span id="brisbane-clock" class="font-mono font-bold text-amber-200">--:--</span>
+            </div>
+            <div class="inline-flex items-center gap-1.5 rounded-xl border border-white/25 bg-sky-950/35 px-2.5 py-1 backdrop-blur-md">
+              <span class="h-2 w-2 rounded-full bg-sky-300 animate-pulse"></span>
+              <span class="text-white/85">雪梨夏令 (AEDT, 快1hr):</span>
+              <span id="sydney-clock" class="font-mono font-bold text-amber-200">--:--</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右上角：日期膠囊 ＋ 縮小版倒數計時器 -->
+        <div class="flex flex-col items-start gap-2.5 sm:items-end shrink-0">
+          <span class="inline-flex items-center gap-2 rounded-full border border-white/25 bg-sky-950/30 px-3.5 py-1.5 text-xs font-semibold text-white backdrop-blur-md sm:text-sm">
+            <i class="fa-regular fa-calendar-check text-amber-300"></i>
+            2026.12.17 (四) — 12.29 (二)
+          </span>
+
+          <!-- 縮小精緻版倒數計時器 -->
+          <div class="flex items-center gap-3 rounded-2xl border border-white/30 bg-sky-950/40 px-3.5 py-2.5 shadow-lg backdrop-blur-md">
+            <div class="text-left sm:text-right">
+              <div id="countdown-status-label" class="text-[11px] font-bold tracking-wide text-sky-100">
+                <i class="fa-solid fa-plane-departure mr-1 text-amber-300"></i>距離起飛倒數
+              </div>
+              <div class="mt-0.5 text-[10px] font-medium text-white/75">12/17 23:55 (UTC+8)</div>
+            </div>
+
+            <div class="flex items-center gap-1.5 text-center">
+              <div class="min-w-[46px] rounded-xl bg-white/95 px-2.5 py-1.5 text-slate-800 shadow-xs">
+                <div id="cd-days" class="text-lg font-extrabold leading-none text-ocean-700">--</div>
+                <div class="mt-0.5 text-[9px] font-extrabold tracking-wider text-slate-500">天</div>
+              </div>
+              <div class="min-w-[46px] rounded-xl bg-white/95 px-2.5 py-1.5 text-slate-800 shadow-xs">
+                <div id="cd-hours" class="text-lg font-extrabold leading-none text-sky-600">--</div>
+                <div class="mt-0.5 text-[9px] font-extrabold tracking-wider text-slate-500">時</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 黏性導覽列：城市篩選 & 每日快速跳轉按鈕 -->
+  <nav class="sticky top-0 z-30 border-b border-sand-200 bg-sand-50/95 shadow-sm backdrop-blur-md">
+    <div class="mx-auto max-w-6xl px-4 py-3 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5" id="region-filters">
+          <button data-region="all" class="region-btn active shrink-0 rounded-full bg-ocean-600 px-4 py-1.5 text-xs font-bold text-white shadow-sm transition hover:bg-ocean-700 sm:text-sm">
+            全部行程 (12/17–12/29)
+          </button>
+          <button data-region="brisbane" class="region-btn shrink-0 rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-slate-700 ring-1 ring-slate-200 transition hover:bg-eucalyptus-50 sm:text-sm">
+            🌿 布里斯本 (12/17–12/20)
+          </button>
+          <button data-region="goldcoast" class="region-btn shrink-0 rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-slate-700 ring-1 ring-slate-200 transition hover:bg-ocean-50 sm:text-sm">
+            🏄 黃金海岸 (12/20–12/23)
+          </button>
+          <button data-region="sydney" class="region-btn shrink-0 rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-slate-700 ring-1 ring-slate-200 transition hover:bg-sky-50 sm:text-sm">
+            ⛵ 雪梨 (12/23–12/29)
+          </button>
+        </div>
+
+        <button onclick="openBookingsSummary()" class="shrink-0 inline-flex items-center gap-1.5 rounded-full bg-sky-100 px-3.5 py-1.5 text-xs font-bold text-ocean-900 ring-1 ring-sky-300/80 transition hover:bg-sky-200">
+          <i class="fa-solid fa-ticket text-ocean-600"></i>
+          <span>票券與預約狀態總覽</span>
+        </button>
+      </div>
+
+      <!-- 每日快速日期跳轉列 -->
+      <div id="day-pills-container" class="mt-2.5 flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1">
+        <!-- 由 JS 動態生成 -->
+      </div>
+    </div>
+  </nav>
+
+  <!-- 主要內容區塊 -->
+  <main class="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8">
+    <div id="itinerary-container" class="space-y-9">
+      <!-- 由 JS 動態渲染每日 Google Maps 路線圖與行程卡片 -->
+    </div>
+  </main>
+
+  <!-- 頁尾 -->
+  <footer class="mt-14 border-t border-sand-200 bg-white py-8 text-center text-sm text-slate-500">
+    <div class="mx-auto max-w-6xl px-4">
+      <p class="font-bold text-slate-700">2026 澳洲夏日聖誕之旅 • 專屬互動行程與 Google Maps 路線手冊</p>
+      <p class="mt-1 text-xs text-slate-400">點擊地圖上的紅色地標或景點卡片即可開啟詳細介紹與即時導航 • 祝旅途平安順心！</p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       景點詳細介紹彈跳視窗 (Modal) - 含右上角關閉鈕 & 內嵌 Google Maps
+       ========================================================= -->
+  <div id="spot-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/65 p-4 backdrop-blur-sm" aria-modal="true" role="dialog">
+    <div id="modal-backdrop" class="absolute inset-0"></div>
+
+    <div class="modal-animate relative z-10 flex max-h-[90vh] w-full max-w-2xl flex-col overflow-hidden rounded-3xl bg-white shadow-2xl ring-1 ring-slate-200">
+      <div id="modal-header-bg" class="relative bg-gradient-to-r from-ocean-700 to-sky-600 px-6 py-5 text-white">
+        <!-- 右上角清晰好按的圓形關閉按鈕 -->
+        <button id="modal-close-btn" type="button" aria-label="關閉視窗" class="absolute top-4 right-4 flex h-10 w-10 items-center justify-center rounded-full bg-black/25 text-lg font-extrabold text-white shadow-md transition hover:scale-105 hover:bg-black/45 focus:outline-none focus:ring-2 focus:ring-white">
+          ✕
+        </button>
+
+        <div class="pr-12">
+          <div class="flex flex-wrap items-center gap-2">
+            <span id="modal-day-badge" class="rounded-full bg-white/25 px-3 py-0.5 text-xs font-extrabold text-white backdrop-blur-sm">
+              12/18 (五)
+            </span>
+            <span id="modal-status-badge" class="rounded-full bg-amber-300 px-3 py-0.5 text-xs font-extrabold text-slate-900 shadow-sm">
+              票券狀態
+            </span>
+          </div>
+          <h2 id="modal-title" class="mt-2 text-xl font-extrabold leading-snug sm:text-2xl">
+            景點名稱
+          </h2>
+          <p id="modal-subtitle" class="mt-0.5 text-xs font-medium text-white/90 sm:text-sm">
+            副標題資訊
+          </p>
+        </div>
+      </div>
+
+      <div class="overflow-y-auto p-6 space-y-5">
+        <div id="modal-note-box" class="rounded-2xl border border-amber-200 bg-amber-50/95 p-4">
+          <div class="flex items-start gap-3">
+            <div class="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-amber-400/30 text-amber-700">
+              <i class="fa-solid fa-lightbulb text-sm"></i>
+            </div>
+            <div>
+              <h4 class="text-xs font-extrabold uppercase tracking-wider text-amber-800">行前提醒 & 交通攻略</h4>
+              <p id="modal-note-text" class="mt-1 text-sm font-medium leading-relaxed text-amber-950"></p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="flex items-center gap-2 text-sm font-extrabold text-slate-800">
+            <i class="fa-solid fa-circle-info text-ocean-600"></i>
+            <span>景點背景與體驗介紹</span>
+          </h3>
+          <p id="modal-description" class="mt-2 text-sm leading-relaxed text-slate-600 sm:text-base">
+            詳細介紹內容...
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+          <div class="rounded-2xl bg-slate-50 p-3.5 ring-1 ring-slate-200/70">
+            <div class="text-xs font-bold text-slate-400">
+              <i class="fa-regular fa-clock mr-1 text-ocean-600"></i>時間 / 營業時間參考
+            </div>
+            <div id="modal-hours" class="mt-1 text-sm font-bold text-slate-700">
+              09:00 - 17:00
+            </div>
+          </div>
+          <div class="rounded-2xl bg-slate-50 p-3.5 ring-1 ring-slate-200/70">
+            <div class="text-xs font-bold text-slate-400">
+              <i class="fa-solid fa-star mr-1 text-amber-500"></i>必看亮點 / 必吃推薦
+            </div>
+            <div id="modal-highlights" class="mt-1 text-sm font-bold text-slate-700">
+              必拍打卡點
+            </div>
+          </div>
+        </div>
+
+        <!-- 內嵌 Google Maps 位置區塊 -->
+        <div class="rounded-2xl border border-slate-200 bg-slate-50/80 p-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="flex items-center gap-1.5 text-sm font-extrabold text-slate-800">
+                <i class="fa-solid fa-map-location-dot text-rose-500"></i>
+                <span>Google Maps 地標位置</span>
+              </h3>
+              <p id="modal-address" class="mt-0.5 text-xs text-slate-500">
+                地址資訊
+              </p>
+            </div>
+
+            <a id="modal-gmaps-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl bg-ocean-600 px-4 py-2.5 text-xs font-bold text-white shadow-sm transition hover:bg-ocean-700 active:scale-95 sm:text-sm">
+              <i class="fa-solid fa-diamond-turn-right"></i>
+              <span>開啟 Google Maps 導航</span>
+            </a>
+          </div>
+
+          <div class="mt-3 overflow-hidden rounded-xl border border-slate-200 bg-slate-200">
+            <iframe
+              id="modal-gmaps-iframe"
+              title="Google Maps 地標位置"
+              class="h-56 w-full border-0 sm:h-64"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="">
+            </iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-between border-t border-slate-100 bg-slate-50 px-6 py-3.5">
+        <span class="text-xs text-slate-400">按 ESC 鍵或點擊右上角 ✕ 關閉視窗</span>
+        <button id="modal-bottom-close-btn" type="button" class="rounded-xl bg-slate-200 px-5 py-2 text-xs font-bold text-slate-700 transition hover:bg-slate-300 sm:text-sm">
+          關閉
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       票券與預約狀態總覽 Modal
+       ========================================================= -->
+  <div id="bookings-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/65 p-4 backdrop-blur-sm">
+    <div id="bookings-backdrop" class="absolute inset-0"></div>
+    <div class="modal-animate relative z-10 flex max-h-[85vh] w-full max-w-xl flex-col overflow-hidden rounded-3xl bg-white shadow-2xl">
+      <div class="relative bg-gradient-to-r from-ocean-700 to-sky-500 px-6 py-5 text-white">
+        <button id="bookings-close-btn" type="button" aria-label="關閉總覽" class="absolute top-4 right-4 flex h-10 w-10 items-center justify-center rounded-full bg-black/20 text-lg font-extrabold text-white transition hover:bg-black/40">
+          ✕
+        </button>
+        <h2 class="text-xl font-extrabold"><i class="fa-solid fa-clipboard-check mr-2"></i>票券、航班與重要預約狀態總覽</h2>
+        <p class="mt-1 text-xs text-sky-100">出發前與旅途中快速核對已購票項目與關鍵時間</p>
+      </div>
+      <div class="overflow-y-auto p-6 space-y-3 text-sm">
+        <div class="rounded-xl border border-emerald-200 bg-emerald-50/70 p-3.5">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-emerald-900">✈️ 12/17 去程航班 CI053（台灣 → 布里斯本）</span>
+            <span class="rounded-full bg-emerald-600 px-2.5 py-0.5 text-xs font-bold text-white">已訂機票</span>
+          </div>
+          <div class="mt-1 text-slate-700">12/17 (四) 23:55 台灣起飛 → 12/18 (五) 10:45 抵達布里斯本 (BNE)</div>
+        </div>
+
+        <div class="rounded-xl border border-amber-200 bg-amber-50/70 p-3.5">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-amber-900">🕰️ 12/18 布里斯本市政廳鐘塔導覽</span>
+            <span class="rounded-full bg-amber-500 px-2.5 py-0.5 text-xs font-bold text-white">待線上預約</span>
+          </div>
+          <div class="mt-1 text-slate-700">免費導覽（10:15–16:45 每 15 分鐘一梯次），建議提前上 Museum of Brisbane 官網預約下午時段或現場 3 樓領票。</div>
+        </div>
+
+        <div class="rounded-xl border border-emerald-200 bg-emerald-50/70 p-3.5">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-emerald-900">🐬 12/21 黃金海岸海洋世界 (Sea World)</span>
+            <span class="rounded-full bg-emerald-600 px-2.5 py-0.5 text-xs font-bold text-white">已購票</span>
+          </div>
+          <div class="mt-1 text-slate-700">週一全日暢玩黃金海岸海洋世界。</div>
+        </div>
+
+        <div class="rounded-xl border border-emerald-200 bg-emerald-50/70 p-3.5">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-emerald-900">🐨 12/22 可倫賓野生動物保護區</span>
+            <span class="rounded-full bg-emerald-600 px-2.5 py-0.5 text-xs font-bold text-white">已購票＋已預約 10:00</span>
+          </div>
+          <div class="mt-1 text-slate-700">已預約 <strong>10:00 無尾熊拍照體驗</strong>，建議最晚 09:30 抵達入口入園。</div>
+        </div>
+
+        <div class="rounded-xl border border-emerald-200 bg-emerald-50/70 p-3.5">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-emerald-900">✈️ 12/23 國內線航班 JQ413（黃金海岸 → 雪梨）</span>
+            <span class="rounded-full bg-emerald-600 px-2.5 py-0.5 text-xs font-bold text-white">已訂機票</span>
+          </div>
+          <div class="mt-1 text-slate-700">12:45 PM Jetstar 捷星航空 (OOL → SYD)，建議 11:15 AM 前抵達機場（注意雪梨夏令時間快 1 小時）。</div>
+        </div>
+
+        <div class="rounded-xl border border-rose-200 bg-rose-50/70 p-3.5">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-rose-900">🍝 12/24 平安夜晚餐：Bar Totti's</span>
+            <span class="rounded-full bg-rose-600 px-2.5 py-0.5 text-xs font-bold text-white">晚餐已訂位 20:00</span>
+          </div>
+          <div class="mt-1 text-slate-700">若需取消請務必於 18:00 前（提前 2 小時以上），否則收取 $50 AUD／人。</div>
+        </div>
+
+        <div class="rounded-xl border border-emerald-200 bg-emerald-50/70 p-3.5">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-emerald-900">🦒 12/25 聖誕節：塔龍加動物園 (Taronga Zoo)</span>
+            <span class="rounded-full bg-emerald-600 px-2.5 py-0.5 text-xs font-bold text-white">已購票 (KKday)</span>
+          </div>
+          <div class="mt-1 text-slate-700">聖誕節園內纜車通常停駛，建議從環形碼頭搭渡輪轉接駁公車。</div>
+        </div>
+
+        <div class="rounded-xl border border-slate-200 bg-slate-50 p-3.5">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-slate-800">🏔️ 12/27 藍山一日遊 (Blue Mountains)</span>
+            <span class="rounded-full bg-slate-600 px-2.5 py-0.5 text-xs font-bold text-white">尚未訂票</span>
+          </div>
+          <div class="mt-1 text-slate-700">待決定自由行（Central 搭藍山線火車 + 網購 Scenic World 套票）或跟團一日遊（KKday / Klook）。</div>
+        </div>
+
+        <div class="rounded-xl border border-emerald-200 bg-emerald-50/70 p-3.5">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-emerald-900">✈️ 12/28 回程航班 CI052（雪梨 → 台灣）</span>
+            <span class="rounded-full bg-emerald-600 px-2.5 py-0.5 text-xs font-bold text-white">已訂機票</span>
+          </div>
+          <div class="mt-1 text-slate-700">12/28 (一) 22:10 雪梨起飛（建議 19:00 前抵達機場辦理報到與退稅）→ 12/29 (二) 04:20 AM 抵達台灣。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       行程資料、擬真 Google Maps 風格路線地圖生成器與互動邏輯
+       ========================================================= -->
+  <script>
+    // ==========================================
+    // 1. 完整 13 天行程與擬真 Google Maps 地理路線座標資料庫
+    // ==========================================
+    const itineraryData = [
+      {
+        day: 1,
+        dateStr: "12/17",
+        weekday: "週四",
+        region: "brisbane",
+        regionLabel: "台灣 ✈️ 澳洲",
+        themeTitle: "夜機啟程飛往布里斯本",
+        summary: "23:55（台灣時間）搭乘 CI053 自桃園機場出發直飛昆士蘭布里斯本，展開 13 天澳洲夏日聖誕之旅！",
+        routeInfo: {
+          transportSummary: "國際長途夜機直飛 CI053（桃園 TPE 23:55 → 布里斯本 BNE 10:45，飛行約 8 小時 50 分）",
+          googleMapsRouteUrl: "https://www.google.com/maps/dir/Taiwan+Taoyuan+International+Airport/Brisbane+Airport+BNE",
+          mapStyle: "flight_out",
+          scaleText: "3,400 km",
+          pins: [
+            { num: 1, x: 145, y: 68, label: "桃園機場 TPE", sub: "23:55 CI053 起飛", spotId: "d1-flight" },
+            { num: 2, x: 615, y: 152, label: "布里斯本 BNE", sub: "隔日 10:45 抵達", spotId: "d1-flight" }
+          ],
+          legBadges: [
+            { x: 380, y: 102, text: "✈️ CI053 夜航 ~8h50m" }
+          ]
+        },
+        spots: [
+          {
+            id: "d1-flight",
+            time: "23:55 台灣時間",
+            category: "國際航班",
+            statusBadge: "已訂機票（夜機出發）",
+            statusType: "confirmed",
+            icon: "fa-plane-departure",
+            title: "桃園機場 (TPE) → 布里斯本 (BNE) 晚班機 CI053",
+            subtitle: "23:55（台灣時間）出發飛往布里斯本",
+            note: "已訂機票（夜機出發）。布里斯本比台灣快 2 小時（AEST, UTC+10），建議隨身攜帶頸枕、眼罩、保濕用品與薄外套，在飛機上好好補眠。",
+            description: "搭乘夜班飛機 CI053 直飛澳洲昆士蘭州首府布里斯本，隔天上午 10:45 即可精神飽滿地展開市區探索。",
+            hours: "12/17 23:55（台灣時間）起飛 → 12/18 10:45（澳洲時間）抵達",
+            highlights: "夜機直飛省去白日交通時間、抵達即開啟布里斯本行程",
+            address: "Brisbane Airport (BNE), Airport Dr, Brisbane Airport QLD 4008, Australia",
+            mapQuery: "Brisbane Airport BNE"
+          }
+        ]
+      },
+      {
+        day: 2,
+        dateStr: "12/18",
+        weekday: "週五",
+        region: "brisbane",
+        regionLabel: "布里斯本 Brisbane",
+        themeTitle: "抵達布里斯本、市政廳鐘塔導覽 & 皇后街採買",
+        summary: "10:45 抵達布里斯本進市區寄放行李，下午參觀市政廳鐘塔與博物館，傍晚逛皇后街商圈與超市補貨。",
+        routeInfo: {
+          transportSummary: "BNE 機場進市區 → 飯店寄放行李 (CLLIX Brisbane Skytower) → 步行至布里斯本市政廳 (Clock Tower) → Queen Street Mall & 超市採買",
+          googleMapsRouteUrl: "https://www.google.com/maps/dir/Brisbane+Airport+BNE/CLLIX+Brisbane+Skytower+Apartments/Brisbane+City+Hall/Queen+Street+Mall+Brisbane",
+          mapStyle: "brisbane_cbd",
+          scaleText: "2 km",
+          pins: [
+            { num: 1, x: 640, y: 52, label: "BNE 機場", sub: "10:45 抵達", spotId: "d2-arrive" },
+            { num: 2, x: 430, y: 142, label: "市區飯店寄行李", sub: "Skytower", spotId: "d2-arrive" },
+            { num: 3, x: 245, y: 112, label: "市政廳鐘塔", sub: "MoB 博物館", spotId: "d2-clocktower" },
+            { num: 4, x: 325, y: 155, label: "Queen St Mall", sub: "超市補貨", spotId: "d2-queenst" }
+          ],
+          legBadges: [
+            { x: 540, y: 90, text: "🚆 Airtrain/車 20m" },
+            { x: 310, y: 105, text: "🚶 步行 8m" }
+          ]
+        },
+        spots: [
+          {
+            id: "d2-arrive",
+            time: "10:45 抵達",
+            category: "機場交通 & 住宿",
+            statusBadge: "已訂機票",
+            statusType: "confirmed",
+            icon: "fa-building",
+            title: "抵達布里斯本 (BNE) → 進市區寄放行李 / 飯店 Check-in",
+            subtitle: "住宿節點：CLLIX Brisbane Skytower Apartments（布里斯本市中心）",
+            note: "10:45（澳洲時間）抵達布里斯本機場後，可搭 Airtrain 或 Uber/計程車進市區先寄放行李，下午再正式辦理飯店 Check-in。",
+            description: "布里斯本市中心緊鄰布里斯本河，步行即可串聯植物園、市政廳與皇后街購物大道，生活機能極佳。",
+            hours: "10:45 抵達 BNE；飯店通常 14:00 後可辦理 Check-in",
+            highlights: "先寄放行李輕裝出遊、布里斯本河岸市中心氛圍",
+            address: "222 Margaret St, Brisbane City QLD 4000, Australia",
+            mapQuery: "CLLIX Brisbane Skytower Apartments"
+          },
+          {
+            id: "d2-clocktower",
+            time: "下午時段",
+            category: "歷史地標 & 博物館",
+            statusBadge: "鐘塔導覽待線上預約",
+            statusType: "pending",
+            icon: "fa-landmark",
+            title: "布里斯本市政廳鐘塔導覽 (Clock Tower Tour) & Museum of Brisbane",
+            subtitle: "可順遊 3 樓 Museum of Brisbane（布里斯本博物館）",
+            note: "💡 鐘塔導覽預約：導覽免費（10:15–16:45 每 15 分鐘一梯次，名額有限），建議提前上 Museum of Brisbane 官網免費預約下午時段，或抵達市政廳 3 樓先領當日票！",
+            description: "搭乘澳洲最古老的手動操作電梯之一登上文藝復興風格的市政廳鐘樓，近距離觀看巨大時鐘機械運作並俯瞰喬治王廣場；3 樓的 Museum of Brisbane 則免費展出布里斯本歷史與當代藝術。",
+            hours: "10:00–17:00（鐘塔導覽 10:15–16:45 每 15 分鐘一梯次）",
+            highlights: "免費復古手動電梯登頂、市政廳鐘樓視野、3 樓免費博物館",
+            address: "Brisbane City Hall, 64 Adelaide St, Brisbane City QLD 4000, Australia",
+            mapQuery: "Brisbane City Hall"
+          },
+          {
+            id: "d2-queenst",
+            time: "傍晚時段",
+            category: "商圈購物 & 超市",
+            statusBadge: "自由逛街採買",
+            statusType: "free",
+            icon: "fa-bag-shopping",
+            title: "Queen Street Mall 商圈逛逛 ＋ 超市採買",
+            subtitle: "布里斯本最熱鬧露天步行購物中心 & 澳洲國民超市補貨",
+            note: "💡 超市採買：皇后街商圈地下 Woolworths 或周邊 Coles 營業至約 21:00，方便第一天補貨飲用水、早餐優格、澳洲盛產櫻桃與芒果、Tim Tam 餅乾！",
+            description: "匯集超過 700 家商店與百貨公司的步行大道，週五晚間通常有延長營業與街頭表演，聖誕節前夕更有璀璨的節慶裝飾。",
+            hours: "週五晚間商店與超市多營業至 21:00",
+            highlights: "皇后街聖誕燈飾、Woolworths / Coles 超市採買",
+            address: "Queen St, Brisbane City QLD 4000, Australia",
+            mapQuery: "Queen Street Mall Brisbane"
+          }
+        ]
+      },
+      {
+        day: 3,
+        dateStr: "12/19",
+        weekday: "週六",
+        region: "brisbane",
+        regionLabel: "布里斯本 Brisbane",
+        themeTitle: "西區週六早市、GOMA 美術館、南岸公園 & James Street",
+        summary: "沿著布里斯本河岸展開最道地的週末散步！逛早市、看當代藝術、打卡 Brisbane Sign 與人造沙灘，下午順遊時髦的 James Street。",
+        routeInfo: {
+          transportSummary: "The West End Markets → 沿河岸步行/199 公車 → GOMA → 往南步行 5 分鐘至 South Bank & Brisbane Sign (順找 Tiny Doors) → CityCat 渡輪或 199 公車 ($0.50 AUD) → James Street",
+          googleMapsRouteUrl: "https://www.google.com/maps/dir/The+West+End+Markets+Brisbane/Gallery+of+Modern+Art+Brisbane/South+Bank+Parklands+Brisbane/James+Street+Fortitude+Valley+Brisbane",
+          mapStyle: "brisbane_river",
+          scaleText: "1 km",
+          pins: [
+            { num: 1, x: 120, y: 158, label: "West End 早市", sub: "09:00 Davies Park", spotId: "d3-westend" },
+            { num: 2, x: 255, y: 98, label: "GOMA 美術館", sub: "免費看展", spotId: "d3-goma" },
+            { num: 3, x: 375, y: 138, label: "South Bank", sub: "Brisbane Sign", spotId: "d3-southbank" },
+            { num: 4, x: 615, y: 65, label: "James Street", sub: "渡輪/199公車", spotId: "d3-jamesst" }
+          ],
+          legBadges: [
+            { x: 185, y: 118, text: "🚌 199/步行" },
+            { x: 495, y: 92, text: "⛴️ CityCat $0.50" }
+          ]
+        },
+        spots: [
+          {
+            id: "d3-westend",
+            time: "上午 09:00–10:30",
+            category: "週六限定早市",
+            statusBadge: "免費入場",
+            statusType: "free",
+            icon: "fa-basket-shopping",
+            title: "The West End Markets（西區週六限定早市）",
+            subtitle: "Davies Park • 百年無花果樹下的波希米亞風情早市",
+            note: "💡 The West End Markets 營業時間：僅每週六 06:00 – 14:00 營業（Davies Park），建議 09:00–10:30 抵達最熱鬧並順便吃早午餐！",
+            description: "坐落在布里斯本河畔 Davies Park 的綠蔭大樹下，集結超過 150 個手作工藝、有機農產、現烤可頌與異國街頭美食攤位，現場還有音樂演出。",
+            hours: "每週六 06:00 – 14:00",
+            highlights: "河畔無花果樹下吃早午餐、精品手沖咖啡、手作市集",
+            address: "Montague Rd & Jane St, West End QLD 4101, Australia",
+            mapQuery: "The West End Markets Brisbane"
+          },
+          {
+            id: "d3-goma",
+            time: "上午至中午",
+            category: "當代美術館",
+            statusBadge: "免費入場",
+            statusType: "free",
+            icon: "fa-palette",
+            title: "Gallery of Modern Art（GOMA，昆士蘭現代美術館）",
+            subtitle: "澳洲規模最大的現代與當代藝術館",
+            note: "💡 南岸公園順遊動線：從西區市集沿河岸步行或搭公車（如 199 號）可達 GOMA（免費入場），看展吹冷氣後往南步行 5 分鐘即達南岸公園！",
+            description: "以大膽通透的現代建築空間與豐富的亞太當代藝術館藏聞名，互動裝置藝術豐富，館內的藝術設計書店也極具質感。",
+            hours: "每日 10:00 – 17:00（常設展免費入場）",
+            highlights: "免費世界級當代藝術展、建築光影、藝術選物書店",
+            address: "Stanley Pl, South Brisbane QLD 4101, Australia",
+            mapQuery: "Gallery of Modern Art Brisbane"
+          },
+          {
+            id: "d3-southbank",
+            time: "中午至下午",
+            category: "河濱公園 & 地標",
+            statusBadge: "免費入場／自由逛街",
+            statusType: "free",
+            icon: "fa-umbrella-beach",
+            title: "South Bank Parklands（南岸公園）& Brisbane Sign 地標",
+            subtitle: "城市中心人造沙灘、九重葛花廊 & 尋找街頭彩繪小門 Tiny Doors",
+            note: "💡 從 GOMA 往南步行 5 分鐘即為彩色「BRISBANE」地標字樣與全澳唯一的市中心免費人造沙灘 Streets Beach，沿途與市中心巷弄亦可順路尋找藝術家創作的街頭彩繪小門（Tiny Doors）！",
+            description: "1988 年世博會舊址改建的河濱綠洲，擁有椰林白沙灘、紫色九重葛拱門花廊（The Arbour）、摩天輪與週末創意市集。",
+            hours: "公園全天開放",
+            highlights: "Brisbane Sign 彩色地標、Streets Beach 人造沙灘、尋找 Tiny Doors",
+            address: "Stanley St Plaza, South Brisbane QLD 4101, Australia",
+            mapQuery: "South Bank Parklands Brisbane"
+          },
+          {
+            id: "d3-jamesst",
+            time: "下午（有空順遊）",
+            category: "設計潮流街區",
+            statusBadge: "自由逛街 ($0.50 AUD 交通)",
+            statusType: "free",
+            icon: "fa-mug-hot",
+            title: "James Street 街區（可逛 James Street Market）",
+            subtitle: "Fortitude Valley • 布里斯本最時髦的綠意設計選物街區",
+            note: "💡 前往 James Street 交通：可從 South Bank 碼頭搭 CityCat 渡輪沿河賞景至 New Farm Park／Teneriffe 碼頭步行前往，或直接搭 199 號公車直達（全程適用昆士蘭 $0.50 AUD 單一票價）！",
+            description: "熱帶綠植與現代建築美學完美融合的時尚街區，匯集澳洲設計師品牌、精品咖啡館、人氣義式冰淇淋與高質感美食生鮮市集 James Street Market。",
+            hours: "商店約 10:00 – 17:00，餐廳營業至晚間",
+            highlights: "搭 CityCat 渡輪賞河景、James Street Market 美食選物、街拍建築",
+            address: "James St, Fortitude Valley QLD 4006, Australia",
+            mapQuery: "James Street Market Fortitude Valley"
+          }
+        ]
+      },
+      {
+        day: 4,
+        dateStr: "12/20",
+        weekday: "週日",
+        region: "goldcoast",
+        regions: ["brisbane", "goldcoast"],
+        regionLabel: "布里斯本 🚆 黃金海岸",
+        themeTitle: "搭乘大眾交通前往黃金海岸衝浪者天堂",
+        summary: "體驗昆士蘭超佛心 $0.50 AUD 單一票價大眾運輸！搭火車轉輕軌輕鬆抵達陽光燦爛的黃金海岸。",
+        routeInfo: {
+          transportSummary: "布里斯本市區車站 → Gold Coast Line 火車 → Helensvale 站同站轉乘 → G:link 輕軌 → 衝浪者天堂 (Surfers Paradise)，全程約 1.5 小時 ($0.50 AUD)",
+          googleMapsRouteUrl: "https://www.google.com/maps/dir/Central+Station+Brisbane/Helensvale+Station/Surfers+Paradise+QLD",
+          mapStyle: "gc_transfer",
+          scaleText: "15 km",
+          pins: [
+            { num: 1, x: 140, y: 58, label: "布里斯本市區", sub: "刷卡進站 $0.50", spotId: "d4-transfer" },
+            { num: 2, x: 410, y: 118, label: "Helensvale 站", sub: "同站轉乘輕軌", spotId: "d4-transfer" },
+            { num: 3, x: 615, y: 155, label: "Surfers Paradise", sub: "衝浪者天堂", spotId: "d4-transfer" }
+          ],
+          legBadges: [
+            { x: 270, y: 78, text: "🚆 Gold Coast Line" },
+            { x: 525, y: 124, text: "🚊 G:link 輕軌" }
+          ]
+        },
+        spots: [
+          {
+            id: "d4-transfer",
+            time: "白天移動日",
+            category: "跨城大眾交通",
+            statusBadge: "現場感應刷卡 ($0.50 AUD)",
+            statusType: "free",
+            icon: "fa-train-tram",
+            title: "布里斯本 → 黃金海岸（Gold Coast Line 火車 ＋ G:link 輕軌）",
+            subtitle: "路線：布里斯本市區搭 Gold Coast Line 火車至 Helensvale 站，同站轉乘 G:link 輕軌",
+            note: "💡 昆士蘭東南部單一票價 $0.50 AUD／趟（不含機場站），直接刷信用卡／Apple Pay 或 Go Card（上下車／進出站皆需刷卡）！全程約 1.5 小時，抵達衝浪者天堂後可先去飯店（如 Paradise Centre Apartments）寄放行李並逛海灘。",
+            description: "昆士蘭州政府實施的超優惠大眾運輸票價，無論距離遠近每趟僅需 0.50 澳幣！在 Helensvale 車站下車後依照指標即可無縫轉乘藍黃相間的 G:link 輕軌直達衝浪者天堂核心地帶。",
+            hours: "火車與輕軌班次密集，全程約 1.5 小時",
+            highlights: "$0.50 AUD 超值票價、直接刷 Apple Pay / 信用卡感應搭乘、衝浪者天堂海灘",
+            address: "Helensvale Station, Helensvale QLD 4212, Australia",
+            mapQuery: "Surfers Paradise Beach Gold Coast"
+          }
+        ]
+      },
+      {
+        day: 5,
+        dateStr: "12/21",
+        weekday: "週一",
+        region: "goldcoast",
+        regionLabel: "黃金海岸 Gold Coast",
+        themeTitle: "黃金海岸海洋世界 (Sea World) 全日暢玩",
+        summary: "前往臨海大型海洋主題樂園 Sea World，觀賞精彩海豚秀、北極熊、企鵝館與刺激雲霄飛車！",
+        routeInfo: {
+          transportSummary: "衝浪者天堂 (Surfers Paradise) → 搭乘 705 路公車或 Uber (約 15 分鐘) → Sea World 海洋世界全日暢玩",
+          googleMapsRouteUrl: "https://www.google.com/maps/dir/Surfers+Paradise+QLD/Sea+World+Gold+Coast",
+          mapStyle: "gc_seaworld",
+          scaleText: "1 km",
+          pins: [
+            { num: 1, x: 350, y: 158, label: "衝浪者天堂", sub: "Surfers Paradise", spotId: "d5-seaworld" },
+            { num: 2, x: 435, y: 65, label: "Sea World 海洋世界", sub: "Main Beach 半島", spotId: "d5-seaworld" }
+          ],
+          legBadges: [
+            { x: 315, y: 112, text: "🚌 705 公車 / Uber ~15m" }
+          ]
+        },
+        spots: [
+          {
+            id: "d5-seaworld",
+            time: "09:30 – 17:00",
+            category: "海洋主題樂園",
+            statusBadge: "已購票",
+            statusType: "confirmed",
+            icon: "fa-water",
+            title: "Sea World（黃金海岸海洋世界）",
+            subtitle: "澳洲唯一臨海大型海洋生態與遊樂主題樂園",
+            note: "已購票！建議提前下載「Village Roadshow Theme Parks」官方 App 綁定門票並查看當日海豚表演（Affinity Dolphin Presentation）、海獅秀與水上特技秀時刻表；搭乘大眾運輸同樣享有 $0.50 AUD 單一票價。",
+            description: "結合海洋生物保育與刺激遊樂設施的經典樂園！可以近距離觀察北極熊、國王企鵝、鯊魚灣與海豚，還能挑戰 Leviathan 木質雲霄飛車與亞特蘭提斯新園區。",
+            hours: "每日 09:30 – 17:00（遊樂設施 10:00 開放）",
+            highlights: "海豚與海獅生態秀、北極熊與企鵝館、木質雲霄飛車",
+            address: "Seaworld Dr, Main Beach QLD 4217, Australia",
+            mapQuery: "Sea World Gold Coast"
+          }
+        ]
+      },
+      {
+        day: 6,
+        dateStr: "12/22",
+        weekday: "週二",
+        region: "goldcoast",
+        regionLabel: "黃金海岸 Gold Coast",
+        themeTitle: "可倫賓野生動物保護區 & 10:00 無尾熊拍照體驗",
+        summary: "圓夢抱無尾熊合照！與袋鼠、彩虹吸蜜鸚鵡近距離互動，傍晚回到衝浪者天堂享受海風。",
+        routeInfo: {
+          transportSummary: "衝浪者天堂 → G:link 輕軌至 Broadbeach South 站轉 700 路公車 (或搭 Uber，約 35 分鐘) → 可倫賓野生動物保護區 (09:30 前入園)",
+          googleMapsRouteUrl: "https://www.google.com/maps/dir/Surfers+Paradise+QLD/Currumbin+Wildlife+Sanctuary",
+          mapStyle: "gc_currumbin",
+          scaleText: "5 km",
+          pins: [
+            { num: 1, x: 260, y: 55, label: "衝浪者天堂", sub: "08:30 出發", spotId: "d6-currumbin" },
+            { num: 2, x: 475, y: 155, label: "可倫賓保護區", sub: "10:00 無尾熊拍照", spotId: "d6-currumbin" }
+          ],
+          legBadges: [
+            { x: 345, y: 108, text: "🚊 輕軌轉 700 公車 / Uber" }
+          ]
+        },
+        spots: [
+          {
+            id: "d6-currumbin",
+            time: "09:30 入園 / 10:00 拍照",
+            category: "野生動物保護區",
+            statusBadge: "已購票＋已預約場次",
+            statusType: "confirmed",
+            icon: "fa-paw",
+            title: "Currumbin Wildlife Sanctuary（可倫賓野生動物保護區）",
+            subtitle: "• 10:00 無尾熊拍照體驗（Koala Photo Session）",
+            note: "⚠️ 建議最晚 09:30 抵達入口入園，預留時間步行至拍照區！昆士蘭州是澳洲少數允許親手抱無尾熊拍照的州別，千萬別錯過 10:00 預約場次！",
+            description: "擁有超過 75 年歷史的雨林野生動物園，除了能與毛茸茸的無尾熊擁抱合影，還能免費餵食野生袋鼠、體驗熱鬧的彩虹吸蜜鸚鵡餵食秀（08:00 與 16:00）、搭乘園區小火車並參觀野生動物醫院。",
+            hours: "每日 09:00 – 16:00（10:00 無尾熊拍照預約）",
+            highlights: "10:00 抱無尾熊合照、近距離餵袋鼠、彩虹鸚鵡餵食秀",
+            address: "28 Tomewin St, Currumbin QLD 4223, Australia",
+            mapQuery: "Currumbin Wildlife Sanctuary"
+          }
+        ]
+      },
+      {
+        day: 7,
+        dateStr: "12/23",
+        weekday: "週三",
+        region: "sydney",
+        regions: ["goldcoast", "sydney"],
+        regionLabel: "黃金海岸 ✈️ 雪梨",
+        themeTitle: "飛往雪梨！海德公園、聖母主教座堂聖誕燈光秀 & CBD",
+        summary: "搭乘 Jetstar JQ413 飛往雪梨，搭 Airport Link 快速進市區，傍晚漫步海德公園與聖母主教座堂欣賞聖誕燈光投影。",
+        routeInfo: {
+          transportSummary: "OOL 機場 (12:45 Jetstar JQ413) → SYD 雪梨機場 → Airport Link 火車 (T8線 15分鐘) → 海德公園 & 聖母主教座堂 → Fabbrica Pasta / CBD",
+          googleMapsRouteUrl: "https://www.google.com/maps/dir/Gold+Coast+Airport/Sydney+Airport/Hyde+Park+Sydney/St+Mary's+Cathedral+Sydney/Fabbrica+Pasta+Shop+Sydney",
+          mapStyle: "sydney_day7",
+          scaleText: "2 km",
+          pins: [
+            { num: 1, x: 145, y: 158, label: "SYD 雪梨機場", sub: "T8 線 15分進城", spotId: "d7-flight" },
+            { num: 2, x: 385, y: 105, label: "海德公園 & 大教堂", sub: "聖誕燈光秀", spotId: "d7-hydepark" },
+            { num: 3, x: 270, y: 68, label: "Fabbrica & CBD", sub: "手工義大利麵", spotId: "d7-fabbrica" }
+          ],
+          legBadges: [
+            { x: 245, y: 132, text: "🚆 Airport Link T8線" },
+            { x: 335, y: 74, text: "🚶 步行 6m" }
+          ]
+        },
+        spots: [
+          {
+            id: "d7-flight",
+            time: "12:45 PM 起飛",
+            category: "澳洲國內航班",
+            statusBadge: "已訂機票",
+            statusType: "confirmed",
+            icon: "fa-plane",
+            title: "黃金海岸（OOL）飛往 雪梨（SYD）｜Jetstar JQ413",
+            subtitle: "12:45 PM 起飛 • 抵達雪梨後搭 Airport Link 火車 (T8 線) 進市區",
+            note: "⚠️ 留意雪梨夏令時間快 1 小時（AEDT, UTC+11）；建議 11:15 AM 前抵達 OOL 機場報到！💡 機場進市區：搭 Airport Link 火車（T8 線）約 15 分鐘直達市區，直接刷信用卡／Apple Pay 感應進站。",
+            description: "搭乘捷星航空 JQ413 飛往新南威爾斯州首府雪梨，抵達後無需另外購買交通卡，直接用感應式信用卡或手機 Apple Pay 刷卡即可搭乘機場快線進市區飯店放行李。",
+            hours: "12:45 OOL 起飛 → 15:15 SYD（夏令時間）抵達",
+            highlights: "記得調快手錶 1 小時、直接刷 Apple Pay 搭 T8 機場快線",
+            address: "Gold Coast Airport (OOL), Eastern Ave, Bilinga QLD 4225, Australia",
+            mapQuery: "Gold Coast Airport"
+          },
+          {
+            id: "d7-hydepark",
+            time: "下午至傍晚",
+            category: "公園 & 歷史教堂",
+            statusBadge: "免費參觀",
+            statusType: "free",
+            icon: "fa-church",
+            title: "Hyde Park（海德公園）& St Mary's Cathedral（聖母主教座堂）",
+            subtitle: "無花果樹林蔭大道 & 聖誕節限定 Lights of Christmas 投影秀",
+            note: "💡 聖誕點燈與晚餐：聖母主教座堂就在海德公園東側正對面，晚間通常有聖誕燈光投影秀（Lights of Christmas），現場氣氛非常夢幻！",
+            description: "澳洲最古老的城市公園海德公園，筆直的無花果樹大道盡頭即是氣勢恢宏的哥德式砂岩建築聖母主教座堂，每年 12 月教堂外牆都會化身巨型聖誕光雕畫布。",
+            hours: "公園全天開放；大教堂 06:30 – 18:30；晚間聖誕點燈秀",
+            highlights: "海德公園林蔭大道、哥德式大教堂、Lights of Christmas 燈光秀",
+            address: "St Marys Rd, Sydney NSW 2000, Australia",
+            mapQuery: "St Mary's Cathedral Sydney"
+          },
+          {
+            id: "d7-fabbrica",
+            time: "晚間時段",
+            category: "晚餐候選 & 逛街",
+            statusBadge: "自由逛街／候選餐廳",
+            statusType: "free",
+            icon: "fa-utensils",
+            title: "晚餐（候選）：Fabbrica Pasta Shop CBD & 雪梨市區（CBD）逛逛",
+            subtitle: "雪梨市中心超人氣手作新鮮義大利麵餐館",
+            note: "💡 Fabbrica 手工義大利麵人氣高，建議提前確認當晚營業與候位；餐後可順道在雪梨 CBD（Martin Place 聖誕樹、Pitt Street 一帶）散步感受聖誕前夕氣氛。",
+            description: "隱身在雪梨 CBD King Street 的高人氣手作義大利麵餐廳，每日新鮮製作各種造型義大利麵，搭配濃郁醬汁與澳洲葡萄酒，深受本地饕客喜愛。",
+            hours: "午餐與晚餐時段營業（建議提前確認當晚候位）",
+            highlights: "每日現做新鮮手工義大利麵、雪梨 CBD 聖誕街景",
+            address: "89 King St, Sydney NSW 2000, Australia",
+            mapQuery: "Fabbrica Pasta Shop Sydney CBD"
+          }
+        ]
+      },
+      {
+        day: 8,
+        dateStr: "12/24",
+        weekday: "週四",
+        region: "sydney",
+        regionLabel: "雪梨（平安夜）",
+        themeTitle: "PIÑA 早午餐、邦代海灘、雪梨歌劇院 & 20:00 Bar Totti's",
+        summary: "平安夜充實行程！早起吃排隊早午餐 PIÑA，前往邦代海灘大啖牛排，下午搭 333 公車直達環形碼頭看歌劇院，晚間 20:00 享用 Bar Totti's！",
+        routeInfo: {
+          transportSummary: "搭火車至 Kings Cross (PIÑA) → 333 公車 → Bondi Beach & Macelleria → 333 公車直達返回 Circular Quay & 雪梨歌劇院 → 20:00 Bar Totti's",
+          googleMapsRouteUrl: "https://www.google.com/maps/dir/Kings+Cross+Station+Sydney/PINA+Potts+Point/Bondi+Beach/Macelleria+Bondi+Beach/Sydney+Opera+House/Bar+Totti's+Sydney",
+          mapStyle: "sydney_day8",
+          scaleText: "2 km",
+          pins: [
+            { num: 1, x: 350, y: 125, label: "PIÑA 早午餐", sub: "Kings Cross 站", spotId: "d8-pina" },
+            { num: 2, x: 615, y: 152, label: "Bondi Beach", sub: "Macelleria 午餐", spotId: "d8-bondi" },
+            { num: 3, x: 245, y: 65, label: "雪梨歌劇院", sub: "Circular Quay", spotId: "d8-operahouse" },
+            { num: 4, x: 185, y: 112, label: "Bar Totti's", sub: "20:00 平安夜訂位", spotId: "d8-bartottis" }
+          ],
+          legBadges: [
+            { x: 485, y: 145, text: "🚌 333 公車往邦代" },
+            { x: 420, y: 85, text: "🚌 333 直達環形碼頭" }
+          ]
+        },
+        spots: [
+          {
+            id: "d8-pina",
+            time: "08:30 – 09:00 抵達",
+            category: "人氣早午餐",
+            statusBadge: "現場候位（不接受訂位）",
+            statusType: "free",
+            icon: "fa-egg",
+            title: "搭火車至 Kings Cross 站 → 早午餐：PIÑA",
+            subtitle: "Potts Point 綠蔭街區超人氣排隊早午餐名店",
+            note: "💡 PIÑA 候位：人氣排隊名店且不接受訂位，建議 08:30–09:00 抵達避峰！招牌炒蛋、酪梨酸種麵包與澳式 Flat White 咖啡都非常推薦。",
+            description: "位於充滿歐風住宅氣息的 Potts Point，PIÑA 以創意的季節性早午餐盤與溫暖服務成為雪梨人週末與假日的早午餐首選。",
+            hours: "07:00 – 15:00（不接受訂位）",
+            highlights: "招牌創意炒蛋、正宗澳式 Flat White、Potts Point 街區散步",
+            address: "4/29 Orwell St, Potts Point NSW 2011, Australia",
+            mapQuery: "PINA Potts Point Sydney"
+          },
+          {
+            id: "d8-bondi",
+            time: "上午至中午",
+            category: "世界知名海灘 & 午餐",
+            statusBadge: "自由遊覽",
+            statusType: "free",
+            icon: "fa-sun",
+            title: "Bondi Beach（邦代海灘）& 午餐：Macelleria Bondi Beach",
+            subtitle: "南半球最具代表性的衝浪海灘 & 現選現煎澳洲牛排館",
+            note: "💡 邦代海灘交通：從 PIÑA 可搭公車（如 333 號）前往邦代海灘；午餐推薦就在海灘旁的 Macelleria Bondi Beach，可直接在冰櫃挑選喜歡的澳洲牛排部位或漢堡現點現煎！",
+            description: "擁有金色新月形海灣與湛藍海浪的傳奇海灘，別忘了走到南端的 Bondi Icebergs 俯瞰懸崖邊的無邊際海水泳池，這是雪梨最經典的明信片視角。",
+            hours: "海灘全天開放；Macelleria 11:30 – 21:30",
+            highlights: "Bondi Icebergs 懸崖海景泳池、邦代沙灘衝浪、Macelleria 現煎牛排",
+            address: "110 Campbell Parade, Bondi Beach NSW 2026, Australia",
+            mapQuery: "Macelleria Bondi Beach"
+          },
+          {
+            id: "d8-operahouse",
+            time: "下午至傍晚",
+            category: "世界文化遺產",
+            statusBadge: "免費戶外參觀",
+            statusType: "free",
+            icon: "fa-monument",
+            title: "Circular Quay（環形碼頭）→ Sydney Opera House（雪梨歌劇院）",
+            subtitle: "近距離欣賞白帆建築奇蹟與雪梨港灣大橋",
+            note: "💡 午餐後回 Circular Quay 建議直搭 333 號公車（直達免轉乘），或搭公車至 Bondi Junction 站轉乘 T4 線火車。⚠️ 平安夜提醒：市區一般商店約 17:00–18:00 陸續提早打烊！",
+            description: "雪梨最耀眼的地標建築，近距離看其實是由超過百萬片米白色與奶油色瓷磚拼接而成，在夏季午後陽光與海風吹拂下美得令人屏息。",
+            hours: "戶外廣場全天開放",
+            highlights: "近距離觸摸歌劇院瓷磚、港灣大橋同框合影、環形碼頭海風",
+            address: "Bennelong Point, Sydney NSW 2000, Australia",
+            mapQuery: "Sydney Opera House"
+          },
+          {
+            id: "d8-bartottis",
+            time: "20:00 晚餐",
+            category: "平安夜預約餐廳",
+            statusBadge: "晚餐已訂位 20:00",
+            statusType: "confirmed",
+            icon: "fa-wine-glass",
+            title: "20:00 晚餐：Bar Totti's",
+            subtitle: "雪梨 CBD 超人氣木火窯烤麵包與義式餐酒館",
+            note: "⚠️ 重要取消規定：晚餐 Bar Totti's 已訂位 20:00，若取消需提前 2 小時以上（18:00 前），否則收取 $50 AUD／人！必點現烤膨鬆木火麵包搭配 Burrata 起司與冷肉拼盤。",
+            description: "隸屬於澳洲知名 Merivale 餐飲集團的熱門義式餐廳，隱身在 George Street 的優雅中庭內，氣氛熱鬧歡愉，非常適合慶祝平安夜。",
+            hours: "已訂位 20:00",
+            highlights: "現烤木火窯烤麵包、布拉塔起司 (Burrata)、平安夜微醺盛宴",
+            address: "330A George St, Sydney NSW 2000, Australia",
+            mapQuery: "Bar Totti's Sydney"
+          }
+        ]
+      },
+      {
+        day: 9,
+        dateStr: "12/25",
+        weekday: "週五",
+        region: "sydney",
+        regionLabel: "雪梨（聖誕節）",
+        themeTitle: "聖誕節搭渡輪遊塔龍加動物園 (Taronga Zoo)",
+        summary: "聖誕節國定假日多數商店公休，正好搭乘雪梨港渡輪前往全年無休、坐擁歌劇院海景的塔龍加動物園！",
+        routeInfo: {
+          transportSummary: "Circular Quay 環形碼頭 → 搭乘雪梨港渡輪 (約 12 分鐘賞歌劇院海景) → 動物園碼頭轉接駁公車 → Taronga Zoo 塔龍加動物園",
+          googleMapsRouteUrl: "https://www.google.com/maps/dir/Circular+Quay+Sydney/Taronga+Zoo+Sydney",
+          mapStyle: "sydney_day9",
+          scaleText: "1 km",
+          pins: [
+            { num: 1, x: 210, y: 152, label: "Circular Quay", sub: "環形碼頭搭渡輪", spotId: "d9-taronga" },
+            { num: 2, x: 540, y: 65, label: "Taronga Zoo", sub: "搭接駁公車入園", spotId: "d9-taronga" }
+          ],
+          legBadges: [
+            { x: 375, y: 102, text: "⛴️ 雪梨港渡輪 ~12m" }
+          ]
+        },
+        spots: [
+          {
+            id: "d9-taronga",
+            time: "09:30 – 17:00",
+            category: "海景動物園",
+            statusBadge: "已購票（KKday）",
+            statusType: "confirmed",
+            icon: "fa-hippo",
+            title: "Taronga Zoo（塔龍加動物園）",
+            subtitle: "全世界風景最美的海景動物園 • 聖誕節照常營業",
+            note: "⚠️ 聖誕節國定假日提醒：市區多數餐廳與商店公休（園內 Sky Safari 纜車通常停駛，建議從環形碼頭搭渡輪抵達動物園碼頭後，直接轉乘接駁公車上山入園），請提前準備好 KKday 電子憑證與自備簡單點心飲水。",
+            description: "依山面海而建的百年動物園，最經典的畫面就是長頸鹿園區背後直接對著雪梨歌劇院與港灣大橋！園內還能看到澳洲國寶鴨嘴獸、無尾熊、袋鼠以及精彩的海豹與飛鳥表演。",
+            hours: "每日 09:30 – 17:00（聖誕節正常開放）",
+            highlights: "長頸鹿與雪梨歌劇院同框、鴨嘴獸生態館、搭渡輪遊雪梨港",
+            address: "Bradleys Head Rd, Mosman NSW 2088, Australia",
+            mapQuery: "Taronga Zoo Sydney"
+          }
+        ]
+      },
+      {
+        day: 10,
+        dateStr: "12/26",
+        weekday: "週六",
+        region: "sydney",
+        regionLabel: "雪梨（Boxing Day）",
+        themeTitle: "旗艦咖啡、雪梨大學、魚市場螯蝦、Surry Hills & Boxing Day 血拼",
+        summary: "精彩滿點的 Boxing Day！品嚐精品咖啡、漫步哈利波特風格雪梨大學、大啖雪梨魚市場南極深海螯蝦，下午逛文青區與年末折扣季！",
+        routeInfo: {
+          transportSummary: "Toby's Estate 旗艦店 → 步行 10–15 分鐘 → 雪梨大學 → 雪梨魚市場 (建議 11:30–12:00 抵達) → 輕軌 L1 線直達 Central → 步行逛 Surry Hills → 回 CBD 商圈 Shopping",
+          googleMapsRouteUrl: "https://www.google.com/maps/dir/Toby's+Estate+Coffee+Roasters+Chippendale/The+University+of+Sydney/Sydney+Fish+Market/Central+Station+Sydney/Crown+Street+Surry+Hills/Queen+Victoria+Building+Sydney",
+          mapStyle: "sydney_day10",
+          scaleText: "1 km",
+          pins: [
+            { num: 1, x: 255, y: 145, label: "Toby's Estate", sub: "Chippendale", spotId: "d10-tobys" },
+            { num: 2, x: 135, y: 122, label: "雪梨大學", sub: "步行 10-15分", spotId: "d10-usyd" },
+            { num: 3, x: 225, y: 55, label: "雪梨魚市場", sub: "南極深海螯蝦", spotId: "d10-fishmarket" },
+            { num: 4, x: 525, y: 148, label: "Surry Hills", sub: "L1 輕軌至 Central", spotId: "d10-surryhills" },
+            { num: 5, x: 435, y: 78, label: "CBD 折扣季", sub: "Pitt St / QVB", spotId: "d10-cbdshop" }
+          ],
+          legBadges: [
+            { x: 365, y: 118, text: "🚊 L1 輕軌直達 Central" }
+          ]
+        },
+        spots: [
+          {
+            id: "d10-tobys",
+            time: "上午早咖啡",
+            category: "精品咖啡旗艦店",
+            statusBadge: "Boxing Day 國定假日",
+            statusType: "holiday",
+            icon: "fa-mug-saucer",
+            title: "Toby's Estate Coffee Roasters（Chippendale 旗艦店）",
+            subtitle: "澳洲精品咖啡代表品牌烘焙旗艦店",
+            note: "💡 咖啡廳營業時間：Boxing Day 國定假日期間，獨立咖啡廳可能有假日調整營業時間或加收 10%–15% 假日服務費（出發前可再確認實際開門時間）。",
+            description: "紅磚倉庫改建的旗艦咖啡烘焙空間，不僅能品嚐最道地的澳式精品手沖與 Flat White，也能近距離觀賞咖啡烘焙與選購咖啡豆伴手禮。",
+            hours: "約 07:00 – 15:00（Boxing Day 請留意假日營業時間）",
+            highlights: "旗艦烘焙工坊氛圍、正宗澳式精品咖啡",
+            address: "32-36 City Rd, Chippendale NSW 2008, Australia",
+            mapQuery: "Toby's Estate Coffee Roasters Chippendale"
+          },
+          {
+            id: "d10-usyd",
+            time: "上午散步",
+            category: "百年名校建築",
+            statusBadge: "免費參觀",
+            statusType: "free",
+            icon: "fa-graduation-cap",
+            title: "The University of Sydney（雪梨大學）",
+            subtitle: "從 Toby's Estate 步行約 10–15 分鐘 • 霍格華茲風格砂岩城堡",
+            note: "從 Chippendale 旗艦店步行約 10–15 分鐘即可抵達主校區四方庭院（Main Quadrangle），古色古香的砂岩拱廊草坪非常適合拍照留念。",
+            description: "創立於 1850 年的澳洲最古老大學，新哥德式建築的砂岩迴廊與大鐘樓充滿濃厚的英倫學術風情，宛如走進《哈利波特》電影場景。",
+            hours: "校園戶外全天開放",
+            highlights: "Main Quadrangle 砂岩迴廊、大鐘樓、英倫古典草坪",
+            address: "Camperdown NSW 2050, Australia",
+            mapQuery: "The University of Sydney"
+          },
+          {
+            id: "d10-fishmarket",
+            time: "11:30 – 12:00 抵達",
+            category: "必吃海鮮市場",
+            statusBadge: "自由用餐",
+            statusType: "free",
+            icon: "fa-shrimp",
+            title: "Sydney Fish Market（雪梨魚市場）",
+            subtitle: "南半球最大海鮮市場 • 必吃「南極深海螯蝦」刺身與現剖生蠔",
+            note: "💡 雪梨魚市場動線與人潮：12/25 聖誕節休市一天後，12/26 通常人潮較多，建議 11:30–12:00 左右抵達避開正午尖峰！必點超鮮甜的「南極深海螯蝦 (Scampi)」刺身與現剖生蠔；餐後可搭輕軌 L1 線直達中央車站轉逛 Surry Hills（戶外用餐請小心海鷗搶食）。",
+            description: "匯集最新鮮的澳洲海產，從生食級南極深海螯蝦、龍蝦、塔斯馬尼亞生蠔到現炸魚薯條應有盡有，買完海鮮後可坐在港邊木棧道吹著海風大快朵頤。",
+            hours: "07:00 – 16:00（建議 11:30–12:00 抵達）",
+            highlights: "南極深海螯蝦刺身、塔斯馬尼亞現開生蠔、港邊木棧道用餐",
+            address: "Corner Pyrmont Bridge Rd &, Bank St, Pyrmont NSW 2009, Australia",
+            mapQuery: "Sydney Fish Market"
+          },
+          {
+            id: "d10-surryhills",
+            time: "下午散步",
+            category: "文青設計街區",
+            statusBadge: "自由逛街",
+            statusType: "free",
+            icon: "fa-shop",
+            title: "逛 Surry Hills 區域（魚市場搭輕軌 L1 線直達 Central Station）",
+            subtitle: "維多利亞式鑄鐵陽台排屋、設計選品店與潮流街區",
+            note: "💡 魚市場搭輕軌 L1 Dulwich Hill Line 直達 Central Station，出站步行約 5–10 分鐘即達 Surry Hills！Boxing Day 當天部分獨立小店可能調整營業時間或公休（連鎖選品店多照常營業）。",
+            description: "雪梨最具創意靈魂的街區，保留了 19 世紀精緻的維多利亞式鑄鐵陽台排屋，沿著 Crown Street 與 Bourke Street 漫步非常愜意。",
+            hours: "街道全天開放（Boxing Day 連鎖選品店多照常營業）",
+            highlights: "維多利亞式鑄鐵陽台建築、Crown Street 街拍",
+            address: "Crown St, Surry Hills NSW 2010, Australia",
+            mapQuery: "Crown Street Surry Hills Sydney"
+          },
+          {
+            id: "d10-cbdshop",
+            time: "下午至晚間",
+            category: "Boxing Day 年末折扣季",
+            statusBadge: "年末折扣季開跑",
+            statusType: "holiday",
+            icon: "fa-tags",
+            title: "回市區（CBD）Shopping（Pitt Street Mall、QVB、Westfield Sydney 等）",
+            subtitle: "澳洲年度最大折扣季 Boxing Day Sale 血拼採買",
+            note: "💡 逛完 Surry Hills 可從 Central Station 搭火車（1–2 站達 Town Hall／Wynyard）或輕軌 L2/L3 線進市區百貨繼續採買！記得同一家店單筆滿 AUD $300 可索取 Tax Invoice 辦理機場退稅。",
+            description: "12 月 26 日是澳洲最重要的年度購物節，從絕美的維多利亞女王大廈 (QVB) 到熱鬧的 Pitt Street Mall 與 Westfield Sydney，各大品牌皆祭出年度超值折扣。",
+            hours: "約 09:00 – 21:00（Boxing Day 延長營業）",
+            highlights: "Boxing Day 年度大折扣、QVB 水晶聖誕樹、滿 $300 AUD 退稅攻略",
+            address: "Pitt St Mall, Sydney NSW 2000, Australia",
+            mapQuery: "Pitt Street Mall Sydney"
+          }
+        ]
+      },
+      {
+        day: 11,
+        dateStr: "12/27",
+        weekday: "週日",
+        region: "sydney",
+        regionLabel: "雪梨近郊（藍山）",
+        themeTitle: "世界自然遺產：藍山國家公園一日遊 (Blue Mountains)",
+        summary: "走進尤加利樹揮發油霧交織的藍色山谷！造訪三姊妹岩、搭乘景觀世界三種刺激纜車並漫步蘿拉小鎮。",
+        routeInfo: {
+          transportSummary: "自由行：Central 站搭藍山線火車 (約 2 小時) → Katoomba 站轉 686 公車/觀光巴士 → Echo Point 三姊妹岩 & Scenic World 三種纜車 → 蘿拉小鎮 (Leura)",
+          googleMapsRouteUrl: "https://www.google.com/maps/dir/Central+Station+Sydney/Katoomba+Station/Echo+Point+Lookout/Scenic+World+Blue+Mountains/Leura+Mall+Leura",
+          mapStyle: "sydney_day11",
+          scaleText: "20 km",
+          pins: [
+            { num: 1, x: 645, y: 145, label: "Central 站", sub: "藍山線火車 2hr", spotId: "d11-bluemountains" },
+            { num: 2, x: 345, y: 78, label: "Katoomba 站", sub: "轉 686 環線公車", spotId: "d11-bluemountains" },
+            { num: 3, x: 255, y: 142, label: "三姊妹岩", sub: "Echo Point 峽谷", spotId: "d11-bluemountains" },
+            { num: 4, x: 120, y: 125, label: "Scenic World", sub: "三種刺激纜車", spotId: "d11-bluemountains" },
+            { num: 5, x: 465, y: 92, label: "蘿拉小鎮", sub: "Leura 下午茶", spotId: "d11-bluemountains" }
+          ],
+          legBadges: [
+            { x: 545, y: 110, text: "🚆 Blue Mountains Line" }
+          ]
+        },
+        spots: [
+          {
+            id: "d11-bluemountains",
+            time: "全日一日遊",
+            category: "世界自然遺產一日遊",
+            statusBadge: "尚未訂票（待決定自由行或跟團）",
+            statusType: "pending",
+            icon: "fa-mountain",
+            title: "藍山一日遊：景觀世界（Scenic World）、三姊妹岩（Echo Point）、蘿拉小鎮（Leura）",
+            subtitle: "Blue Mountains Day Trip • 自由行 vs. 跟團一日遊完整攻略",
+            note: "💡 兩種玩法與購票比較：\n① 自由行：Central 站搭藍山線火車約 2 小時至 Katoomba 站，轉乘 686 公車或隨上隨下觀光巴士（Scenic World 一日套票約 $64–$70 AUD，建議提前網購免現場排隊）；\n② 跟團一日遊：KKday／Klook 含市區來回接送與纜車套票（約 $100–$150 AUD 起），12 月底旺季建議盡早預訂以免客滿！",
+            description: "距離雪梨市區約 2 小時車程的世界自然遺產！在回音谷（Echo Point）近距離欣賞壯闊的三姊妹岩與傑米遜山谷；在景觀世界（Scenic World）搭乘全球最陡峭的 52 度森林小火車、高空透明底纜車與叢林纜車；最後在如詩如畫的蘿拉花園小鎮（Leura）悠閒喝下午茶。",
+            hours: "Scenic World 每日 09:00 – 17:00",
+            highlights: "52 度傾斜森林礦車、高空玻璃纜車、三姊妹岩、蘿拉花園小鎮",
+            address: "Violet St & Cliff Dr, Katoomba NSW 2780, Australia",
+            mapQuery: "Scenic World Blue Mountains"
+          }
+        ]
+      },
+      {
+        day: 12,
+        dateStr: "12/28",
+        weekday: "週一",
+        region: "sydney",
+        regionLabel: "雪梨 ✈️ 台灣",
+        themeTitle: "雪梨最後巡禮 & 22:10 CI052 晚班機返台",
+        summary: "把握最後一天白天時光補齊澳洲伴手禮與漫步港灣，19:00 前抵達雪梨機場辦理報到與 TRS 退稅！",
+        routeInfo: {
+          transportSummary: "雪梨市區 (白天自由活動 / 最後伴手禮採買) → T8 機場快線火車 (約 15 分鐘) → 19:00 前抵達雪梨國際機場 (SYD T1) 退稅報到 → 22:10 CI052 起飛返台",
+          googleMapsRouteUrl: "https://www.google.com/maps/dir/Sydney+CBD/Sydney+Airport+International+Terminal+T1",
+          mapStyle: "sydney_day12",
+          scaleText: "2 km",
+          pins: [
+            { num: 1, x: 430, y: 65, label: "雪梨 CBD 市區", sub: "白天最後採買", spotId: "d12-daytime" },
+            { num: 2, x: 245, y: 155, label: "SYD T1 國際航廈", sub: "19:00前報到退稅", spotId: "d12-return" }
+          ],
+          legBadges: [
+            { x: 330, y: 110, text: "🚆 T8 機場快線 ~15m" }
+          ]
+        },
+        spots: [
+          {
+            id: "d12-daytime",
+            time: "白天時段",
+            category: "彈性自由行程",
+            statusBadge: "Boxing Day 補假國定假日",
+            statusType: "holiday",
+            icon: "fa-gift",
+            title: "白天行程待安排（Boxing Day 補假國定假日）",
+            subtitle: "可補逛岩石區、皇家植物園麥覺理夫人座椅或最後伴手禮採買",
+            note: "12/28 週一為澳洲 Boxing Day 補假國定假日，大型百貨與市中心商店多照常營業，適合採買 Aesop、T2 茶葉、木瓜霜、夏威夷豆巧克力或補拍沒去到的雪梨景點。",
+            description: "最後一個在南半球陽光照耀下的白天！可悠閒享用早午餐、漫步皇家植物園（Royal Botanic Garden）遠眺歌劇院與港灣大橋，並整理行李戰利品。",
+            hours: "白天自由安排（建議 18:15 左右從市區出發前往機場）",
+            highlights: "最後伴手禮衝刺、皇家植物園海景散步、整理退稅單據",
+            address: "Sydney CBD, NSW 2000, Australia",
+            mapQuery: "The Strand Arcade Sydney"
+          },
+          {
+            id: "d12-return",
+            time: "22:10 澳洲時間",
+            category: "回程國際航班",
+            statusBadge: "已訂機票",
+            statusType: "confirmed",
+            icon: "fa-plane-departure",
+            title: "22:10（澳洲時間）自雪梨（SYD）出發回程 CI052",
+            subtitle: "帶著滿滿夏日聖誕回憶飛返台灣",
+            note: "⚠️ 建議 19:00 前抵達雪梨機場辦理報到與退稅！若有單筆滿 AUD $300 的發票（Tax Invoice），請先下載澳洲「TRS App」填好資料，並預留時間於海關退稅櫃台檢查商品。",
+            description: "從雪梨市區搭乘 T8 機場快線約 15 分鐘即可抵達雪梨國際機場 (T1)，辦理登機託運與退稅手續後，準備搭乘 CI052 返回台灣。",
+            hours: "19:00 前抵達 SYD 機場 → 22:10（澳洲時間）起飛",
+            highlights: "TRS 退稅辦理、免稅店最後巡禮",
+            address: "Sydney Airport (SYD) Terminal 1, Mascot NSW 2020, Australia",
+            mapQuery: "Sydney Airport International Terminal T1"
+          }
+        ]
+      },
+      {
+        day: 13,
+        dateStr: "12/29",
+        weekday: "週二",
+        region: "sydney",
+        regionLabel: "抵達台灣",
+        themeTitle: "04:20 AM 平安抵達台灣桃園機場",
+        summary: "結束 13 天 12 夜精彩的澳洲布里斯本、黃金海岸與雪梨夏日聖誕之旅，平安返家！",
+        routeInfo: {
+          transportSummary: "雪梨 (SYD) 夜間飛行 CI052 → 12/29 04:20 AM（台灣時間）平安抵達桃園國際機場 (TPE)",
+          googleMapsRouteUrl: "https://www.google.com/maps/dir/Sydney+Airport+International+Terminal+T1/Taiwan+Taoyuan+International+Airport",
+          mapStyle: "return_home",
+          scaleText: "3,600 km",
+          pins: [
+            { num: 1, x: 615, y: 152, label: "雪梨機場 SYD", sub: "22:10 CI052 起飛", spotId: "d13-home" },
+            { num: 2, x: 145, y: 68, label: "桃園機場 TPE", sub: "04:20 AM 抵達", spotId: "d13-home" }
+          ],
+          legBadges: [
+            { x: 380, y: 102, text: "✈️ 夜間直飛返台" }
+          ]
+        },
+        spots: [
+          {
+            id: "d13-home",
+            time: "04:20 AM 台灣時間",
+            category: "旅程圓滿落幕",
+            statusBadge: "已訂機票",
+            statusType: "confirmed",
+            icon: "fa-house-circle-check",
+            title: "04:20 AM（台灣時間）抵達台灣桃園機場 (TPE)",
+            subtitle: "2026 澳洲夏日聖誕之旅圓滿完成",
+            note: "清晨抵達台灣氣溫較低（與澳洲盛夏溫差大），下機前別忘了先穿上保暖冬衣與外套！",
+            description: "從南半球的金色海灘、無尾熊擁抱與雪梨歌劇院煙火燈光中滿載回憶歸來，歡迎回家！",
+            hours: "04:20 AM（台灣時間）抵達",
+            highlights: "注意台澳季節溫差保暖、整理旅途美照",
+            address: "Taiwan Taoyuan International Airport (TPE), Taoyuan City, Taiwan",
+            mapQuery: "Taiwan Taoyuan International Airport"
+          }
+        ]
+      }
+    ];
+
+    // ==========================================
+    // 2. 擬真 Google Maps 風格 SVG 簡易路線地圖生成器
+    // ==========================================
+    function generateGoogleMapsStyleSvg(dayObj) {
+      const info = dayObj.routeInfo;
+      const pins = info.pins;
+      const style = info.mapStyle;
+
+      let geoLayer = "";
+
+      if (style === "flight_out" || style === "return_home") {
+        geoLayer = `
+          <rect width="760" height="190" fill="#aadaff" />
+          <path d="M128,44 C146,40 160,55 156,78 C152,96 140,104 132,94 C124,80 120,58 128,44 Z" fill="#f8f9fa" stroke="#dadce0" stroke-width="1.2" />
+          <text x="142" y="34" font-size="9.5" font-weight="700" fill="#5f6368" text-anchor="middle">TAIWAN 台灣</text>
+          <path d="M185,112 L205,118 L200,138 L182,130 Z" fill="#f1f3f4" />
+          <path d="M265,152 L345,158 L340,174 L260,168 Z" fill="#f1f3f4" />
+          <path d="M475,188 L495,120 L545,98 L615,125 L665,165 L655,188 Z" fill="#f8f9fa" stroke="#dadce0" stroke-width="1.2" />
+          <path d="M555,130 L620,145 L635,175 L550,175 Z" fill="#c8e6c9" opacity="0.65" />
+          <text x="580" y="182" font-size="9.5" font-weight="700" fill="#5f6368" text-anchor="middle">AUSTRALIA 澳洲</text>
+          <text x="380" y="155" font-size="10" font-weight="700" fill="#1967d2" opacity="0.55" text-anchor="middle">Pacific Ocean 太平洋</text>
+        `;
+      } else if (style === "brisbane_cbd" || style === "brisbane_river") {
+        geoLayer = `
+          <rect width="760" height="190" fill="#f8f9fa" />
+          <path d="M330,122 L435,115 L445,155 L340,162 Z" fill="#c8e6c9" />
+          <path d="M575,45 L665,42 L672,92 L580,95 Z" fill="#c8e6c9" />
+          <path d="M75,135 L165,130 L170,178 L80,180 Z" fill="#c8e6c9" />
+          <path d="M-10,165 C110,175 165,85 265,92 C355,98 370,168 465,155 C545,144 555,72 655,82 L770,92" fill="none" stroke="#aadaff" stroke-width="24" stroke-linecap="round" />
+          <path d="M180,0 L245,190 M315,0 L355,190 M0,75 L760,55" stroke="#ffffff" stroke-width="4" />
+          <path d="M210,0 L285,112 L445,155 L520,190" fill="none" stroke="#fde293" stroke-width="4.5" />
+          <text x="485" y="146" font-size="9" font-weight="700" fill="#1967d2" transform="rotate(-12 485 146)">Brisbane River</text>
+          <text x="275" y="62" font-size="9" font-weight="700" fill="#70757a">BRISBANE CBD</text>
+        `;
+      } else if (style.startsWith("gc_")) {
+        geoLayer = `
+          <rect width="760" height="190" fill="#f8f9fa" />
+          <path d="M475,0 C495,65 535,125 575,190 L760,190 L760,0 Z" fill="#aadaff" />
+          <path d="M468,0 C488,65 528,125 568,190" fill="none" stroke="#fef08a" stroke-width="7" />
+          <path d="M435,25 C445,75 462,115 480,165" fill="none" stroke="#aadaff" stroke-width="8" stroke-linecap="round" />
+          <rect x="330" y="95" width="75" height="55" rx="8" fill="#c8e6c9" />
+          <path d="M120,0 L385,118 L515,190" fill="none" stroke="#fde293" stroke-width="5" />
+          <path d="M452,0 C472,65 512,125 552,190" fill="none" stroke="#ffffff" stroke-width="4" />
+          <text x="645" y="95" font-size="10" font-weight="700" fill="#1967d2" text-anchor="middle">Coral Sea 太平洋</text>
+          <text x="295" y="88" font-size="8.5" font-weight="700" fill="#b45309">M1 Pacific Mwy</text>
+        `;
+      } else if (style === "sydney_day11") {
+        geoLayer = `
+          <rect width="760" height="190" fill="#f8f9fa" />
+          <path d="M25,25 L495,20 L515,175 L25,178 Z" fill="#c8e6c9" opacity="0.82" />
+          <path d="M85,155 Q245,115 415,165" fill="none" stroke="#aadaff" stroke-width="7" stroke-linecap="round" />
+          <path d="M60,115 Q235,85 435,125" fill="none" stroke="#81c784" stroke-width="1.5" stroke-dasharray="4,4" />
+          <path d="M40,65 L345,78 L465,92 L645,145 L750,152" fill="none" stroke="#fde293" stroke-width="5" />
+          <text x="220" y="46" font-size="9.5" font-weight="700" fill="#1e8e3e">Blue Mountains National Park 藍山國家公園</text>
+          <text x="645" y="122" font-size="9" font-weight="700" fill="#70757a" text-anchor="middle">SYDNEY BASIN</text>
+        `;
+      } else {
+        geoLayer = `
+          <rect width="760" height="190" fill="#f8f9fa" />
+          <path d="M635,0 C618,65 628,125 655,190 L760,190 L760,0 Z" fill="#aadaff" />
+          <path d="M0,45 C140,35 215,72 315,58 C415,44 510,75 635,62 L635,92 C510,104 415,76 315,88 C215,100 140,65 0,76 Z" fill="#aadaff" />
+          <rect x="275" y="76" width="55" height="36" rx="6" fill="#c8e6c9" />
+          <rect x="355" y="95" width="48" height="32" rx="6" fill="#c8e6c9" />
+          <rect x="445" y="125" width="65" height="42" rx="8" fill="#c8e6c9" />
+          <line x1="255" y1="35" x2="255" y2="185" stroke="#fde293" stroke-width="4.5" />
+          <line x1="160" y1="115" x2="625" y2="148" stroke="#ffffff" stroke-width="4" />
+          <text x="455" y="78" font-size="9.5" font-weight="700" fill="#1967d2">Sydney Harbour 雪梨港</text>
+          <text x="700" y="110" font-size="9" font-weight="700" fill="#1967d2" text-anchor="middle">Tasman Sea</text>
+        `;
+      }
+
+      // Google 導航藍 (#4285F4) 路線折線 + 白色外框
+      let pathD = `M ${pins[0].x} ${pins[0].y}`;
+      for (let i = 1; i < pins.length; i++) {
+        const prev = pins[i - 1];
+        const curr = pins[i];
+        const midX = (prev.x + curr.x) / 2;
+        const midY = (prev.y + curr.y) / 2 - 12;
+        pathD += ` Q ${midX} ${midY}, ${curr.x} ${curr.y}`;
+      }
+
+      const badgesSvg = (info.legBadges || []).map(b => `
+        <g transform="translate(${b.x}, ${b.y})">
+          <rect x="-54" y="-11" width="108" height="20" rx="10" fill="#ffffff" stroke="#dadce0" stroke-width="1" />
+          <text x="0" y="2.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#3c4043">${b.text}</text>
+        </g>
+      `).join("");
+
+      const pinsSvg = pins.map(p => `
+        <g class="gmap-pin-group" onclick="openSpotModal('${p.spotId}')" transform="translate(${p.x}, ${p.y})">
+          <title>點擊查看「${p.label}」詳細介紹與導航</title>
+          <ellipse cx="0" cy="2" rx="8" ry="3.2" fill="rgba(0,0,0,0.22)" />
+          <path d="M0,0 C-9,-11 -14,-17 -14,-24 A14,14 0 1,1 14,-24 C14,-17 9,-11 0,0 Z" fill="#ea4335" stroke="#ffffff" stroke-width="1.8" />
+          <circle cx="0" cy="-24" r="6.8" fill="#ffffff" />
+          <text x="0" y="-20.8" text-anchor="middle" font-size="9.5" font-weight="800" fill="#b31412">${p.num}</text>
+
+          <g transform="translate(0, 14)">
+            <rect x="-52" y="-8" width="104" height="25" rx="6" fill="rgba(255,255,255,0.95)" stroke="#dadce0" stroke-width="1" />
+            <text x="0" y="2.5" text-anchor="middle" font-size="10" font-weight="800" fill="#202124">${p.label}</text>
+            <text x="0" y="13.5" text-anchor="middle" font-size="8.5" font-weight="600" fill="#5f6368">${p.sub}</text>
+          </g>
+        </g>
+      `).join("");
+
+      return `
+        <svg viewBox="0 0 760 190" class="h-auto w-full select-none" role="img" aria-label="Day ${dayObj.day} Google Maps 風格簡易路線圖">
+          ${geoLayer}
+
+          <!-- Google Maps 導航藍路線 (白色外框 + #4285F4 主線) -->
+          <path d="${pathD}" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="${pathD}" fill="none" stroke="#4285f4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="${pathD}" fill="none" stroke="#8ab4f8" stroke-width="2" stroke-linecap="round" stroke-dasharray="6,8" class="gmaps-route-flow" />
+
+          ${badgesSvg}
+          ${pinsSvg}
+
+          <!-- 左上角 Google Maps 風格圖層標籤 -->
+          <g transform="translate(12, 12)">
+            <rect width="68" height="22" rx="6" fill="#ffffff" stroke="#dadce0" stroke-width="1" />
+            <circle cx="13" cy="11" r="4.5" fill="#4285f4" />
+            <text x="23" y="14.5" font-size="9.5" font-weight="700" fill="#3c4043">路線預覽</text>
+          </g>
+
+          <!-- 右下角 Google Maps 風格比例尺與 + / - 縮放按鈕 -->
+          <g transform="translate(658, 152)">
+            <rect x="0" y="6" width="54" height="16" rx="4" fill="rgba(255,255,255,0.88)" />
+            <path d="M6,16 L6,19 L48,19 L48,16" fill="none" stroke="#5f6368" stroke-width="1.2" />
+            <text x="27" y="15" text-anchor="middle" font-size="8" font-weight="700" fill="#5f6368">${info.scaleText}</text>
+
+            <g transform="translate(62, -16)">
+              <rect width="24" height="42" rx="5" fill="#ffffff" stroke="#dadce0" stroke-width="1" />
+              <line x1="4" y1="21" x2="20" y2="21" stroke="#e8eaed" stroke-width="1" />
+              <text x="12" y="14.5" text-anchor="middle" font-size="13" font-weight="700" fill="#5f6368">+</text>
+              <text x="12" y="34.5" text-anchor="middle" font-size="14" font-weight="700" fill="#5f6368">−</text>
+            </g>
+          </g>
+        </svg>
+      `;
+    }
+
+    // ==========================================
+    // 3. 精簡版出發倒數計時器（僅天與時）與澳洲雙時區即時時鐘
+    // ==========================================
+    const departureTarget = new Date("2026-12-17T23:55:00+08:00").getTime();
+    const tripEndTarget = new Date("2026-12-29T04:20:00+08:00").getTime();
+
+    function updateCountdownAndClocks() {
+      const now = Date.now();
+      const diff = departureTarget - now;
+
+      const daysEl = document.getElementById("cd-days");
+      const hoursEl = document.getElementById("cd-hours");
+      const statusLabel = document.getElementById("countdown-status-label");
+
+      if (diff > 0) {
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+
+        daysEl.textContent = String(days);
+        hoursEl.textContent = String(hours).padStart(2, "0");
+      } else if (now <= tripEndTarget) {
+        statusLabel.innerHTML = '<i class="fa-solid fa-sun mr-1.5 text-amber-300"></i>澳洲夏日聖誕之旅進行中！';
+        daysEl.textContent = "0";
+        hoursEl.textContent = "00";
+      } else {
+        statusLabel.innerHTML = '<i class="fa-solid fa-heart mr-1.5 text-rose-300"></i>2026 澳洲之旅圓滿回憶';
+        daysEl.textContent = "0";
+        hoursEl.textContent = "00";
+      }
+
+      try {
+        const brisbaneStr = new Intl.DateTimeFormat("zh-TW", {
+          timeZone: "Australia/Brisbane",
+          hour: "2-digit",
+          minute: "2-digit",
+          second: "2-digit",
+          hour12: false
+        }).format(new Date());
+
+        const sydneyStr = new Intl.DateTimeFormat("zh-TW", {
+          timeZone: "Australia/Sydney",
+          hour: "2-digit",
+          minute: "2-digit",
+          second: "2-digit",
+          hour12: false
+        }).format(new Date());
+
+        document.getElementById("brisbane-clock").textContent = brisbaneStr;
+        document.getElementById("sydney-clock").textContent = sydneyStr;
+      } catch (e) {
+        document.getElementById("brisbane-clock").textContent = "UTC+10";
+        document.getElementById("sydney-clock").textContent = "UTC+11";
+      }
+    }
+
+    // ==========================================
+    // 4. 動態渲染行程卡片、票券狀態標籤與路線圖
+    // ==========================================
+    let currentRegion = "all";
+    const spotLookupMap = {};
+
+    itineraryData.forEach(dayObj => {
+      dayObj.spots.forEach(spot => {
+        spotLookupMap[spot.id] = {
+          ...spot,
+          dayNum: dayObj.day,
+          dateStr: dayObj.dateStr,
+          weekday: dayObj.weekday,
+          region: dayObj.region
+        };
+      });
+    });
+
+    function getStatusBadgeStyle(statusType) {
+      switch (statusType) {
+        case "confirmed":
+          return "bg-emerald-100 text-emerald-800 ring-1 ring-emerald-300/80";
+        case "pending":
+          return "bg-amber-100 text-amber-900 ring-1 ring-amber-300/80";
+        case "holiday":
+          return "bg-rose-100 text-rose-800 ring-1 ring-rose-300/80";
+        default:
+          return "bg-sky-100 text-sky-800 ring-1 ring-sky-200";
+      }
+    }
+
+    function getRegionTheme(region) {
+      if (region === "brisbane") {
+        return {
+          border: "border-eucalyptus-200",
+          badge: "bg-eucalyptus-600 text-white",
+          accentText: "text-eucalyptus-700",
+          iconBg: "bg-eucalyptus-50 text-eucalyptus-700",
+          modalHeader: "from-eucalyptus-700 to-eucalyptus-500"
+        };
+      }
+      if (region === "goldcoast") {
+        return {
+          border: "border-ocean-200",
+          badge: "bg-ocean-600 text-white",
+          accentText: "text-ocean-700",
+          iconBg: "bg-ocean-50 text-ocean-700",
+          modalHeader: "from-ocean-700 to-cyan-500"
+        };
+      }
+      return {
+        border: "border-sky-200",
+        badge: "bg-sky-600 text-white",
+        accentText: "text-sky-700",
+        iconBg: "bg-sky-50 text-sky-700",
+        modalHeader: "from-ocean-700 to-sky-500"
+      };
+    }
+
+    function renderDayPills(filteredDays) {
+      const container = document.getElementById("day-pills-container");
+      container.innerHTML = filteredDays.map(d => `
+        <a href="#day-${d.day}" class="shrink-0 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-bold text-slate-700 shadow-2xs transition hover:border-ocean-500 hover:bg-sky-50 hover:text-ocean-700">
+          ${d.dateStr} <span class="font-normal text-slate-400">${d.weekday}</span>
+        </a>
+      `).join("");
+    }
+
+    function renderItinerary() {
+      const container = document.getElementById("itinerary-container");
+      const filteredDays = currentRegion === "all"
+        ? itineraryData
+        : itineraryData.filter(d => (d.regions ? d.regions.includes(currentRegion) : d.region === currentRegion));
+
+      renderDayPills(filteredDays);
+
+      container.innerHTML = filteredDays.map(dayObj => {
+        const theme = getRegionTheme(dayObj.region);
+        const routeSvg = generateGoogleMapsStyleSvg(dayObj);
+
+        const spotsHtml = dayObj.spots.map((spot, idx) => `
+          <div onclick="openSpotModal('${spot.id}')" class="group relative flex cursor-pointer flex-col justify-between rounded-2xl border border-slate-200/90 bg-white p-4 shadow-2xs transition-all hover:-translate-y-0.5 hover:border-ocean-400 hover:shadow-md sm:p-5">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 rounded-lg bg-slate-100 px-2.5 py-1 text-xs font-extrabold text-slate-700">
+                  <span class="flex h-5 w-5 items-center justify-center rounded-full bg-rose-500 text-[10px] font-extrabold text-white">${idx + 1}</span>
+                  <span>${spot.time}</span>
+                </span>
+                <span class="rounded-full px-2.5 py-0.5 text-[11px] font-extrabold ${getStatusBadgeStyle(spot.statusType)}">
+                  ${spot.statusBadge}
+                </span>
+              </div>
+
+              <div class="mt-3 flex items-start gap-3">
+                <div class="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${theme.iconBg} transition group-hover:scale-105">
+                  <i class="fa-solid ${spot.icon} text-base"></i>
+                </div>
+                <div>
+                  <h4 class="text-base font-extrabold leading-snug text-slate-800 group-hover:text-ocean-700 sm:text-lg">
+                    ${spot.title}
+                  </h4>
+                  <p class="mt-0.5 text-xs font-medium text-slate-500 sm:text-sm">
+                    ${spot.subtitle}
+                  </p>
+                </div>
+              </div>
+
+              <div class="mt-3 rounded-xl bg-amber-50/80 px-3 py-2 text-xs leading-relaxed text-amber-950 ring-1 ring-amber-200/70">
+                ${spot.note.replace(/\n/g, "<br>")}
+              </div>
+            </div>
+
+            <div class="mt-3.5 flex items-center justify-between border-t border-slate-100 pt-2.5 text-xs font-bold text-ocean-600">
+              <span><i class="fa-solid fa-map-pin mr-1 text-rose-500"></i>點擊查看景點介紹 & Google Maps</span>
+              <span class="transition-transform group-hover:translate-x-1"><i class="fa-solid fa-chevron-right"></i></span>
+            </div>
+          </div>
+        `).join("");
+
+        return `
+          <section id="day-${dayObj.day}" class="scroll-mt-32 overflow-hidden rounded-3xl border ${theme.border} bg-white/95 shadow-sm">
+            <!-- 每日標題列 -->
+            <div class="border-b border-slate-100 bg-gradient-to-r from-slate-50 to-white px-5 py-4 sm:px-7 sm:py-5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2.5">
+                  <span class="rounded-xl ${theme.badge} px-3 py-1 text-xs font-extrabold tracking-wide shadow-2xs sm:text-sm">
+                    DAY ${dayObj.day} • ${dayObj.dateStr} (${dayObj.weekday})
+                  </span>
+                  <span class="text-xs font-extrabold ${theme.accentText} sm:text-sm">
+                    ${dayObj.regionLabel}
+                  </span>
+                </div>
+                <a href="${dayObj.routeInfo.googleMapsRouteUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full bg-ocean-50 px-3 py-1 text-xs font-bold text-ocean-700 ring-1 ring-ocean-200 transition hover:bg-ocean-600 hover:text-white">
+                  <i class="fa-solid fa-route"></i>
+                  <span>Google Maps 開啟當日路線</span>
+                </a>
+              </div>
+
+              <h3 class="mt-2.5 text-xl font-extrabold text-slate-800 sm:text-2xl">
+                ${dayObj.themeTitle}
+              </h3>
+              <p class="mt-1 text-xs leading-relaxed text-slate-500 sm:text-sm">
+                ${dayObj.summary}
+              </p>
+            </div>
+
+            <!-- 擬真 Google Maps 風格簡易路線圖區塊 -->
+            <div class="border-b border-slate-100 bg-slate-50/70 px-5 py-4 sm:px-7">
+              <div class="mb-2 flex flex-wrap items-center justify-between gap-1 text-xs">
+                <span class="font-extrabold text-slate-700">
+                  <i class="fa-solid fa-map-location-dot mr-1.5 text-ocean-600"></i>當日簡易路線圖（點擊地圖上的紅色數字地標可查看詳情）
+                </span>
+                <span class="text-[11px] font-medium text-slate-500">${dayObj.routeInfo.transportSummary}</span>
+              </div>
+              <div class="overflow-hidden rounded-2xl border border-slate-200/90 bg-white shadow-inner">
+                ${routeSvg}
+              </div>
+            </div>
+
+            <!-- 每日景點與活動卡片列表 -->
+            <div class="grid grid-cols-1 gap-4 p-5 sm:p-7 ${dayObj.spots.length > 1 ? 'md:grid-cols-2' : ''}">
+              ${spotsHtml}
+            </div>
+          </section>
+        `;
+      }).join("");
+    }
+
+    // ==========================================
+    // 5. 景點彈跳視窗 & 票券總覽視窗互動控制
+    // ==========================================
+    function openSpotModal(spotId) {
+      const spot = spotLookupMap[spotId];
+      if (!spot) return;
+
+      const theme = getRegionTheme(spot.region);
+      const modal = document.getElementById("spot-modal");
+      const headerBg = document.getElementById("modal-header-bg");
+
+      headerBg.className = `relative bg-gradient-to-r ${theme.modalHeader} px-6 py-5 text-white`;
+      document.getElementById("modal-day-badge").textContent = `DAY ${spot.dayNum} • ${spot.dateStr} (${spot.weekday})`;
+      document.getElementById("modal-status-badge").textContent = spot.statusBadge;
+      document.getElementById("modal-title").textContent = spot.title;
+      document.getElementById("modal-subtitle").textContent = spot.subtitle;
+      document.getElementById("modal-note-text").innerHTML = spot.note.replace(/\n/g, "<br>");
+      document.getElementById("modal-description").textContent = spot.description;
+      document.getElementById("modal-hours").textContent = spot.hours;
+      document.getElementById("modal-highlights").textContent = spot.highlights;
+      document.getElementById("modal-address").textContent = spot.address;
+
+      const encodedQuery = encodeURIComponent(spot.mapQuery || spot.address);
+      document.getElementById("modal-gmaps-link").href = `https://www.google.com/maps/search/?api=1&query=${encodedQuery}`;
+      document.getElementById("modal-gmaps-iframe").src = `https://maps.google.com/maps?q=${encodedQuery}&t=&z=15&ie=UTF8&iwloc=&output=embed`;
+
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeSpotModal() {
+      const modal = document.getElementById("spot-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+      document.getElementById("modal-gmaps-iframe").src = "";
+      document.body.style.overflow = "";
+    }
+
+    function openBookingsSummary() {
+      const modal = document.getElementById("bookings-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeBookingsSummary() {
+      const modal = document.getElementById("bookings-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+      document.body.style.overflow = "";
+    }
+
+    // 綁定城市篩選按鈕與彈跳視窗關閉事件
+    window.addEventListener("DOMContentLoaded", () => {
+      updateCountdownAndClocks();
+      setInterval(updateCountdownAndClocks, 1000);
+      renderItinerary();
+
+      document.querySelectorAll(".region-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".region-btn").forEach(b => {
+            b.classList.remove("active", "bg-ocean-600", "text-white", "shadow-sm");
+            b.classList.add("bg-white", "text-slate-700", "ring-1", "ring-slate-200");
+          });
+          btn.classList.add("active", "bg-ocean-600", "text-white", "shadow-sm");
+          btn.classList.remove("bg-white", "text-slate-700", "ring-1", "ring-slate-200");
+
+          currentRegion = btn.getAttribute("data-region");
+          renderItinerary();
+        });
+      });
+
+      document.getElementById("modal-close-btn").addEventListener("click", closeSpotModal);
+      document.getElementById("modal-bottom-close-btn").addEventListener("click", closeSpotModal);
+      document.getElementById("modal-backdrop").addEventListener("click", closeSpotModal);
+
+      document.getElementById("bookings-close-btn").addEventListener("click", closeBookingsSummary);
+      document.getElementById("bookings-backdrop").addEventListener("click", closeBookingsSummary);
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          closeSpotModal();
+          closeBookingsSummary();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
