@@ -1888,8 +1888,9 @@
               </div>
             </div>
 
-            <!-- 每日景點與活動卡片列表 -->
-            <div class="grid grid-cols-1 gap-4 p-5 sm:p-7 ${dayObj.spots.length > 1 ? 'md:grid-cols-2' : ''}">
+            <!-- 每日景點與活動卡片列表（垂直單欄時間軸 1, 2, 3, 4...） -->
+            <div class="relative flex flex-col gap-4 p-5 sm:p-7">
+              ${dayObj.spots.length > 1 ? '<div class="pointer-events-none absolute top-11 bottom-11 left-10 hidden w-0.5 bg-gradient-to-b from-rose-300 via-sky-300 to-rose-300 sm:left-12 sm:block"></div>' : ''}
               ${spotsHtml}
             </div>
           </section>
