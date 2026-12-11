@@ -670,18 +670,18 @@
       <div class="overflow-y-auto p-6 space-y-3 text-sm">
         <div class="rounded-xl border border-emerald-200 bg-emerald-50/70 p-3.5">
           <div class="flex items-center justify-between">
-            <span class="font-bold text-emerald-900">✈️ 12/17 去程航班 CI053（台灣 → 布里斯本）</span>
+            <span class="font-bold text-emerald-900">🕰️ 12/18 布里斯本市政廳鐘塔導覽</span>
+            <span class="rounded-full bg-emerald-600 px-2.5 py-0.5 text-xs font-bold text-white">已預約 15:15 (4人)</span>
+          </div>
+          <div class="mt-1 text-slate-700">已預約下午 <strong>15:15</strong> 場次（4 個人的票都在西卡 Gmail），可順遊 3 樓免費 Museum of Brisbane。</div>
+        </div>
+
+        <div class="rounded-xl border border-emerald-200 bg-emerald-50/70 p-3.5">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-emerald-900">✈️ 12/17 去程航班 CI053（桃園 → 布里斯本）</span>
             <span class="rounded-full bg-emerald-600 px-2.5 py-0.5 text-xs font-bold text-white">已訂機票</span>
           </div>
           <div class="mt-1 text-slate-700">12/17 (四) 23:55 台灣起飛 → 12/18 (五) 10:45 抵達布里斯本 (BNE)</div>
-        </div>
-
-        <div class="rounded-xl border border-amber-200 bg-amber-50/70 p-3.5">
-          <div class="flex items-center justify-between">
-            <span class="font-bold text-amber-900">🕰️ 12/18 布里斯本市政廳鐘塔導覽</span>
-            <span class="rounded-full bg-amber-500 px-2.5 py-0.5 text-xs font-bold text-white">待線上預約</span>
-          </div>
-          <div class="mt-1 text-slate-700">免費導覽（10:15–16:45 每 15 分鐘一梯次），建議提前上 Museum of Brisbane 官網預約下午時段或現場 3 樓領票。</div>
         </div>
 
         <div class="rounded-xl border border-emerald-200 bg-emerald-50/70 p-3.5">
@@ -718,10 +718,10 @@
 
         <div class="rounded-xl border border-emerald-200 bg-emerald-50/70 p-3.5">
           <div class="flex items-center justify-between">
-            <span class="font-bold text-emerald-900">🦒 12/25 聖誕節：塔龍加動物園 (Taronga Zoo)</span>
+            <span class="font-bold text-emerald-900">🦒 12/25 聖誕節：塔龍加動物園 ＋ 皇家植物園</span>
             <span class="rounded-full bg-emerald-600 px-2.5 py-0.5 text-xs font-bold text-white">已購票 (KKday)</span>
           </div>
-          <div class="mt-1 text-slate-700">聖誕節園內纜車通常停駛，建議從環形碼頭搭渡輪轉接駁公車。</div>
+          <div class="mt-1 text-slate-700">聖誕節園內纜車通常停駛，建議從環形碼頭搭渡輪轉接駁公車；下午搭渡輪返回環形碼頭後前往皇家植物園散步野餐看鸚鵡。</div>
         </div>
 
         <div class="rounded-xl border border-slate-200 bg-slate-50 p-3.5">
@@ -834,17 +834,17 @@
           },
           {
             id: "d2-clocktower",
-            time: "下午時段",
+            time: "下午 15:15 預約場次",
             category: "歷史地標 & 博物館",
-            statusBadge: "鐘塔導覽待線上預約",
-            statusType: "pending",
+            statusBadge: "已預約 15:15（票在西卡 Gmail）",
+            statusType: "confirmed",
             icon: "fa-landmark",
             title: "布里斯本市政廳鐘塔導覽 (Clock Tower Tour) & Museum of Brisbane",
-            subtitle: "可順遊 3 樓 Museum of Brisbane（布里斯本博物館）",
-            note: "💡 鐘塔導覽預約：導覽免費（10:15–16:45 每 15 分鐘一梯次，名額有限），建議提前上 Museum of Brisbane 官網免費預約下午時段，或抵達市政廳 3 樓先領當日票！",
+            subtitle: "已預約下午 3:15（4 個人的票都在西卡 Gmail）• 可順遊 3 樓 Museum of Brisbane",
+            note: "✅ 已預約 15:15 鐘塔導覽（4 個人的票都在西卡 Gmail，建議提前 10–15 分鐘至市政廳 3 樓報到）！導覽免費且可順遊 3 樓布里斯本博物館（Museum of Brisbane）。",
             description: "搭乘澳洲最古老的手動操作電梯之一登上文藝復興風格的市政廳鐘樓，近距離觀看巨大時鐘機械運作並俯瞰喬治王廣場；3 樓的 Museum of Brisbane 則免費展出布里斯本歷史與當代藝術。",
-            hours: "10:00–17:00（鐘塔導覽 10:15–16:45 每 15 分鐘一梯次）",
-            highlights: "免費復古手動電梯登頂、市政廳鐘樓視野、3 樓免費博物館",
+            hours: "10:00–17:00（已預約 15:15 鐘塔導覽場次）",
+            highlights: "15:15 免費復古手動電梯登頂、市政廳鐘樓視野、3 樓免費博物館",
             address: "Brisbane City Hall, 64 Adelaide St, Brisbane City QLD 4000, Australia",
             mapQuery: "Brisbane City Hall"
           },
@@ -1161,22 +1161,23 @@
         weekday: "週四",
         region: "sydney",
         regionLabel: "雪梨（平安夜）",
-        themeTitle: "PIÑA 早午餐、邦代海灘、雪梨歌劇院 & 20:00 Bar Totti's",
-        summary: "平安夜充實行程！早起吃排隊早午餐 PIÑA，前往邦代海灘大啖牛排，下午搭 333 公車直達環形碼頭看歌劇院，晚間 20:00 享用 Bar Totti's！",
+        themeTitle: "PIÑA 早午餐、邦代海灘、雪梨歌劇院 / MCA & 20:00 Bar Totti's",
+        summary: "平安夜充實行程！早起吃排隊早午餐 PIÑA，前往邦代海灘大啖牛排，下午搭 333 公車直達環形碼頭看歌劇院（可順遊澳洲當代藝術博物館 MCA），晚間 20:00 享用 Bar Totti's！",
         routeInfo: {
-          transportSummary: "搭火車至 Kings Cross (PIÑA) → 333 公車 → Bondi Beach & Macelleria → 333 公車直達返回 Circular Quay & 雪梨歌劇院 → 20:00 Bar Totti's",
-          googleMapsRouteUrl: "https://www.google.com/maps/dir/Kings+Cross+Station+Sydney/PINA+Potts+Point/Bondi+Beach/Macelleria+Bondi+Beach/Sydney+Opera+House/Bar+Totti's+Sydney",
+          transportSummary: "搭火車至 Kings Cross (PIÑA) → 333 公車 → Bondi Beach & Macelleria → 333 公車直達返回 Circular Quay、雪梨歌劇院 & MCA → 20:00 Bar Totti's",
+          googleMapsRouteUrl: "https://www.google.com/maps/dir/Kings+Cross+Station+Sydney/PINA+Potts+Point/Bondi+Beach/Macelleria+Bondi+Beach/Sydney+Opera+House/Museum+of+Contemporary+Art+Australia/Bar+Totti's+Sydney",
           mapStyle: "sydney_day8",
           scaleText: "2 km",
           pins: [
             { num: 1, x: 350, y: 125, label: "PIÑA 早午餐", sub: "Kings Cross 站", spotId: "d8-pina" },
             { num: 2, x: 615, y: 152, label: "Bondi Beach", sub: "Macelleria 午餐", spotId: "d8-bondi" },
-            { num: 3, x: 245, y: 65, label: "雪梨歌劇院", sub: "Circular Quay", spotId: "d8-operahouse" },
-            { num: 4, x: 185, y: 112, label: "Bar Totti's", sub: "20:00 平安夜訂位", spotId: "d8-bartottis" }
+            { num: 3, x: 265, y: 58, label: "雪梨歌劇院", sub: "Circular Quay", spotId: "d8-operahouse" },
+            { num: 4, x: 175, y: 74, label: "MCA 藝術館", sub: "週四開至 21:00", spotId: "d8-mca" },
+            { num: 5, x: 185, y: 132, label: "Bar Totti's", sub: "20:00 平安夜訂位", spotId: "d8-bartottis" }
           ],
           legBadges: [
             { x: 485, y: 145, text: "🚌 333 公車往邦代" },
-            { x: 420, y: 85, text: "🚌 333 直達環形碼頭" }
+            { x: 430, y: 82, text: "🚌 333 直達環形碼頭" }
           ]
         },
         spots: [
@@ -1229,6 +1230,22 @@
             mapQuery: "Sydney Opera House"
           },
           {
+            id: "d8-mca",
+            time: "下午至晚間（彈性順遊）",
+            category: "當代藝術博物館",
+            statusBadge: "免費入場（週四開至 21:00）",
+            statusType: "free",
+            icon: "fa-palette",
+            title: "澳洲當代藝術博物館 (Museum of Contemporary Art Australia, MCA)",
+            subtitle: "緊鄰環形碼頭西側與岩石區 • 坐擁雪梨歌劇院無敵海景視野",
+            note: "💡 參觀備註：本次只能排 12/24（週四）從邦迪海灘回來或 12/28（週一）去。12/25 聖誕節休館（多數室內博物館/美術館同日皆休）；12/26 正常開放；平日週二休館、週四開至 21:00。",
+            description: "位於環形碼頭水岸邊的藝術地標，常設展免費開放參觀，展出澳洲與國際前衛當代藝術，館內頂樓咖啡廳與露台更能將雪梨歌劇院與海港盡收眼底。",
+            hours: "週一、週三、週五至週日 10:00–17:00；週四 10:00–21:00（週二及 12/25 聖誕節休館）",
+            highlights: "常設展免費參觀、水岸頂樓俯瞰雪梨歌劇院、設計感藝術選物店",
+            address: "140 George St, The Rocks NSW 2000, Australia",
+            mapQuery: "Museum of Contemporary Art Australia"
+          },
+          {
             id: "d8-bartottis",
             time: "20:00 晚餐",
             category: "平安夜預約餐廳",
@@ -1252,37 +1269,53 @@
         weekday: "週五",
         region: "sydney",
         regionLabel: "雪梨（聖誕節）",
-        themeTitle: "聖誕節搭渡輪遊塔龍加動物園 (Taronga Zoo)",
-        summary: "聖誕節國定假日多數商店公休，正好搭乘雪梨港渡輪前往全年無休、坐擁歌劇院海景的塔龍加動物園！",
+        themeTitle: "聖誕節搭渡輪遊塔龍加動物園 & 皇家植物園野餐看鸚鵡",
+        summary: "聖誕節國定假日多數商店公休，上午搭雪梨港渡輪前往塔龍加動物園，下午搭渡輪返回環形碼頭，漫步皇家植物園散步野餐看野生白鸚鵡！",
         routeInfo: {
-          transportSummary: "Circular Quay 環形碼頭 → 搭乘雪梨港渡輪 (約 12 分鐘賞歌劇院海景) → 動物園碼頭轉接駁公車 → Taronga Zoo 塔龍加動物園",
-          googleMapsRouteUrl: "https://www.google.com/maps/dir/Circular+Quay+Sydney/Taronga+Zoo+Sydney",
+          transportSummary: "Circular Quay 環形碼頭 → 渡輪至 Taronga Zoo 塔龍加動物園 → 下午渡輪返回環形碼頭 → 步行至 Royal Botanic Garden 皇家植物園散步野餐看鸚鵡",
+          googleMapsRouteUrl: "https://www.google.com/maps/dir/Circular+Quay+Sydney/Taronga+Zoo+Sydney/Royal+Botanic+Garden+Sydney",
           mapStyle: "sydney_day9",
           scaleText: "1 km",
           pins: [
-            { num: 1, x: 210, y: 152, label: "Circular Quay", sub: "環形碼頭搭渡輪", spotId: "d9-taronga" },
-            { num: 2, x: 540, y: 65, label: "Taronga Zoo", sub: "搭接駁公車入園", spotId: "d9-taronga" }
+            { num: 1, x: 540, y: 65, label: "Taronga Zoo", sub: "上午渡輪前往動物園", spotId: "d9-taronga" },
+            { num: 2, x: 245, y: 145, label: "雪梨皇家植物園", sub: "下午散步野餐看鸚鵡", spotId: "d9-botanic" }
           ],
           legBadges: [
-            { x: 375, y: 102, text: "⛴️ 雪梨港渡輪 ~12m" }
+            { x: 390, y: 102, text: "⛴️ 雪梨港渡輪往返 ~12m" }
           ]
         },
         spots: [
           {
             id: "d9-taronga",
-            time: "09:30 – 17:00",
+            time: "09:30 – 下午",
             category: "海景動物園",
             statusBadge: "已購票（KKday）",
             statusType: "confirmed",
             icon: "fa-hippo",
             title: "Taronga Zoo（塔龍加動物園）",
             subtitle: "全世界風景最美的海景動物園 • 聖誕節照常營業",
-            note: "⚠️ 聖誕節國定假日提醒：市區多數餐廳與商店公休（園內 Sky Safari 纜車通常停駛，建議從環形碼頭搭渡輪抵達動物園碼頭後，直接轉乘接駁公車上山入園），請提前準備好 KKday 電子憑證與自備簡單點心飲水。",
+            note: "⚠️ 聖誕節國定假日提醒：市區多數餐廳與商店公休（園內 Sky Safari 纜車通常停駛，建議從環形碼頭搭渡輪抵達動物園碼頭後，直接轉乘接駁公車上山入園），請提前準備好 KKday 電子憑證與自備野餐輕食飲水。",
             description: "依山面海而建的百年動物園，最經典的畫面就是長頸鹿園區背後直接對著雪梨歌劇院與港灣大橋！園內還能看到澳洲國寶鴨嘴獸、無尾熊、袋鼠以及精彩的海豹與飛鳥表演。",
             hours: "每日 09:30 – 17:00（聖誕節正常開放）",
             highlights: "長頸鹿與雪梨歌劇院同框、鴨嘴獸生態館、搭渡輪遊雪梨港",
             address: "Bradleys Head Rd, Mosman NSW 2088, Australia",
             mapQuery: "Taronga Zoo Sydney"
+          },
+          {
+            id: "d9-botanic",
+            time: "下午動物園之後",
+            category: "海濱公園野餐 & 賞鳥",
+            statusBadge: "免費入場（聖誕節開放）",
+            statusType: "free",
+            icon: "fa-feather-pointed",
+            title: "Royal Botanic Garden Sydney（雪梨皇家植物園）散步野餐看鸚鵡",
+            subtitle: "從動物園搭渡輪返回環形碼頭步行即達 • 聖誕節草地野餐與野生葵花鳳頭鸚鵡",
+            note: "💡 聖誕節下午提案：從塔龍加動物園搭渡輪回到環形碼頭後，沿著歌劇院旁步道即可走進綠意盎然的皇家植物園！草地上常能見到成群不怕生的白色葵花鳳頭鸚鵡（Sulphur-crested Cockatoo）與彩虹鸚鵡，非常適合在樹蔭下鋪野餐墊悠閒野餐，還能一路散步到麥覺理夫人座椅（Mrs Macquarie's Chair）拍下歌劇院與港灣大橋同框經典視角。",
+            description: "緊鄰雪梨歌劇院與海港的百年植物園，擁有大片面海草坪、熱帶雨林溫室與玫瑰園，是雪梨當地人聖誕節下午家庭野餐、曬太陽與賞鳥的最愛去處。",
+            hours: "每日 07:00 – 20:00（12 月夏季延長開放，免費入園）",
+            highlights: "草地悠閒野餐、近距離看野生白色葵花鸚鵡、麥覺理夫人座椅經典機位",
+            address: "Mrs Macquaries Rd, Sydney NSW 2000, Australia",
+            mapQuery: "Royal Botanic Garden Sydney"
           }
         ]
       },
@@ -1442,22 +1475,39 @@
         weekday: "週一",
         region: "sydney",
         regionLabel: "雪梨 ✈️ 台灣",
-        themeTitle: "雪梨最後巡禮 & 22:10 CI052 晚班機返台",
-        summary: "把握最後一天白天時光補齊澳洲伴手禮與漫步港灣，19:00 前抵達雪梨機場辦理報到與 TRS 退稅！",
+        themeTitle: "雪梨最後巡禮（可安排 MCA 藝術館）& 22:10 CI052 晚班機返台",
+        summary: "把握最後一天白天時光補齊澳洲伴手禮、參觀澳洲當代藝術博物館 (MCA) 與漫步港灣，19:00 前抵達雪梨機場辦理報到與 TRS 退稅！",
         routeInfo: {
-          transportSummary: "雪梨市區 (白天自由活動 / 最後伴手禮採買) → T8 機場快線火車 (約 15 分鐘) → 19:00 前抵達雪梨國際機場 (SYD T1) 退稅報到 → 22:10 CI052 起飛返台",
-          googleMapsRouteUrl: "https://www.google.com/maps/dir/Sydney+CBD/Sydney+Airport+International+Terminal+T1",
+          transportSummary: "雪梨市區 / 澳洲當代藝術博物館 (MCA) / 伴手禮採買 → T8 機場快線火車 (約 15 分鐘) → 19:00 前抵達雪梨國際機場 (SYD T1) 退稅報到 → 22:10 CI052 起飛返台",
+          googleMapsRouteUrl: "https://www.google.com/maps/dir/Museum+of+Contemporary+Art+Australia/Sydney+CBD/Sydney+Airport+International+Terminal+T1",
           mapStyle: "sydney_day12",
           scaleText: "2 km",
           pins: [
-            { num: 1, x: 430, y: 65, label: "雪梨 CBD 市區", sub: "白天最後採買", spotId: "d12-daytime" },
-            { num: 2, x: 245, y: 155, label: "SYD T1 國際航廈", sub: "19:00前報到退稅", spotId: "d12-return" }
+            { num: 1, x: 465, y: 48, label: "MCA 藝術館", sub: "環形碼頭／岩石區", spotId: "d12-mca" },
+            { num: 2, x: 395, y: 88, label: "雪梨 CBD 市區", sub: "白天最後採買", spotId: "d12-daytime" },
+            { num: 3, x: 245, y: 155, label: "SYD T1 國際航廈", sub: "19:00前報到退稅", spotId: "d12-return" }
           ],
           legBadges: [
-            { x: 330, y: 110, text: "🚆 T8 機場快線 ~15m" }
+            { x: 315, y: 122, text: "🚆 T8 機場快線 ~15m" }
           ]
         },
         spots: [
+          {
+            id: "d12-mca",
+            time: "白天時段（推薦安排）",
+            category: "當代藝術博物館",
+            statusBadge: "免費入場（週一正常開館）",
+            statusType: "free",
+            icon: "fa-palette",
+            title: "澳洲當代藝術博物館 (Museum of Contemporary Art Australia, MCA)",
+            subtitle: "位於環形碼頭與岩石區水岸 • 把握返台前最後一天看展與欣賞雪梨港",
+            note: "💡 參觀備註：本次只能排 12/24（週四）從邦迪海灘回來或 12/28（週一）去。12/25 聖誕節休館（多數室內博物館/美術館同日皆休）；12/26 正常開放；平日週二休館、週四開至 21:00。",
+            description: "若 12/24 平安夜下午行程較趕，12/28（週一）白天非常適合安排來 MCA 吹冷氣悠閒看展，逛完還能順遊旁邊的岩石區（The Rocks）挑選澳洲設計師紀念品。",
+            hours: "週一 10:00 – 17:00（常設展免費入場）",
+            highlights: "常設展免費參觀、岩石區水岸散步、頂樓咖啡廳俯瞰港灣",
+            address: "140 George St, The Rocks NSW 2000, Australia",
+            mapQuery: "Museum of Contemporary Art Australia"
+          },
           {
             id: "d12-daytime",
             time: "白天時段",
@@ -1466,11 +1516,11 @@
             statusType: "holiday",
             icon: "fa-gift",
             title: "白天行程待安排（Boxing Day 補假國定假日）",
-            subtitle: "可補逛岩石區、皇家植物園麥覺理夫人座椅或最後伴手禮採買",
+            subtitle: "可補逛岩石區或最後伴手禮採買",
             note: "12/28 週一為澳洲 Boxing Day 補假國定假日，大型百貨與市中心商店多照常營業，適合採買 Aesop、T2 茶葉、木瓜霜、夏威夷豆巧克力或補拍沒去到的雪梨景點。",
-            description: "最後一個在南半球陽光照耀下的白天！可悠閒享用早午餐、漫步皇家植物園（Royal Botanic Garden）遠眺歌劇院與港灣大橋，並整理行李戰利品。",
+            description: "最後一個在南半球陽光照耀下的白天！可悠閒享用早午餐、逛逛市中心百貨與岩石區市集，並整理行李戰利品。",
             hours: "白天自由安排（建議 18:15 左右從市區出發前往機場）",
-            highlights: "最後伴手禮衝刺、皇家植物園海景散步、整理退稅單據",
+            highlights: "最後伴手禮衝刺、整理退稅單據",
             address: "Sydney CBD, NSW 2000, Australia",
             mapQuery: "The Strand Arcade Sydney"
           },
@@ -1888,8 +1938,9 @@
               </div>
             </div>
 
-            <!-- 每日景點與活動卡片列表 -->
-            <div class="grid grid-cols-1 gap-4 p-5 sm:p-7 ${dayObj.spots.length > 1 ? 'md:grid-cols-2' : ''}">
+            <!-- 每日景點與活動卡片列表（垂直單欄時間軸 1, 2, 3, 4...） -->
+            <div class="relative flex flex-col gap-4 p-5 sm:p-7">
+              ${dayObj.spots.length > 1 ? '<div class="pointer-events-none absolute top-11 bottom-11 left-10 hidden w-0.5 bg-gradient-to-b from-rose-300 via-sky-300 to-rose-300 sm:left-12 sm:block"></div>' : ''}
               ${spotsHtml}
             </div>
           </section>
