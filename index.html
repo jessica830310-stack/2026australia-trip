@@ -670,10 +670,10 @@
       <div class="overflow-y-auto p-6 space-y-3 text-sm">
         <div class="rounded-xl border border-emerald-200 bg-emerald-50/70 p-3.5">
           <div class="flex items-center justify-between">
-            <span class="font-bold text-emerald-900">✈️ 12/17 去程航班 CI053（桃園 → 布里斯本）</span>
-            <span class="rounded-full bg-emerald-600 px-2.5 py-0.5 text-xs font-bold text-white">已訂機票</span>
+            <span class="font-bold text-emerald-900">🏔️ 12/27 藍山一日遊 (Blue Mountains)</span>
+            <span class="rounded-full bg-emerald-600 px-2.5 py-0.5 text-xs font-bold text-white">已訂好 KKday (中團)</span>
           </div>
-          <div class="mt-1 text-slate-700">12/17 (四) 23:55 台灣起飛 → 12/18 (五) 10:45 抵達布里斯本 (BNE)</div>
+          <div class="mt-1 text-slate-700">深度一日遊（車去車回）• <strong>07:30~08:30 唐人街達令港富麗華酒店 (Furama Darling Harbour) 集合</strong>（請依憑證確認時間）。<a href="https://www.kkday.com/zh-tw/product/284545" target="_blank" rel="noopener noreferrer" class="font-bold text-ocean-600 underline hover:text-ocean-800">查看 KKday 行程</a></div>
         </div>
 
         <div class="rounded-xl border border-emerald-200 bg-emerald-50/70 p-3.5">
@@ -1440,40 +1440,39 @@
         weekday: "週日",
         region: "sydney",
         regionLabel: "雪梨近郊（藍山）",
-        themeTitle: "世界自然遺產：藍山國家公園一日遊 (Blue Mountains)",
-        summary: "走進尤加利樹揮發油霧交織的藍色山谷！造訪三姊妹岩、搭乘景觀世界三種刺激纜車並漫步蘿拉小鎮。",
+        themeTitle: "世界自然遺產：KKday 藍山深度一日遊 (車去車回)",
+        summary: "已訂好 KKday 藍山中團深度一日遊！早上於唐人街達令港富麗華酒店集合出發，走訪三姊妹岩、景觀世界三種纜車與蘿拉小鎮。",
         routeInfo: {
-          transportSummary: "自由行：Central 站搭藍山線火車 (約 2 小時) → Katoomba 站轉 686 公車/觀光巴士 → Echo Point 三姊妹岩 & Scenic World 三種纜車 → 蘿拉小鎮 (Leura)",
-          googleMapsRouteUrl: "https://www.google.com/maps/dir/Central+Station+Sydney/Katoomba+Station/Echo+Point+Lookout/Scenic+World+Blue+Mountains/Leura+Mall+Leura",
+          transportSummary: "07:30~08:30 唐人街達令港富麗華酒店 (Furama Darling Harbour) 集合出發 → Echo Point 三姊妹岩 → Scenic World 三種纜車 → 蘿拉小鎮 (Leura) → 專車返回雪梨市區",
+          googleMapsRouteUrl: "https://www.google.com/maps/dir/Furama+Darling+Harbour/Echo+Point+Lookout/Scenic+World+Blue+Mountains/Leura+Mall+Leura/Furama+Darling+Harbour",
           mapStyle: "sydney_day11",
           scaleText: "20 km",
           pins: [
-            { num: 1, x: 645, y: 145, label: "Central 站", sub: "藍山線火車 2hr", spotId: "d11-bluemountains" },
-            { num: 2, x: 345, y: 78, label: "Katoomba 站", sub: "轉 686 環線公車", spotId: "d11-bluemountains" },
-            { num: 3, x: 255, y: 142, label: "三姊妹岩", sub: "Echo Point 峽谷", spotId: "d11-bluemountains" },
-            { num: 4, x: 120, y: 125, label: "Scenic World", sub: "三種刺激纜車", spotId: "d11-bluemountains" },
-            { num: 5, x: 465, y: 92, label: "蘿拉小鎮", sub: "Leura 下午茶", spotId: "d11-bluemountains" }
+            { num: 1, x: 645, y: 145, label: "達令港富麗華酒店", sub: "07:30~08:30 集合", spotId: "d11-bluemountains" },
+            { num: 2, x: 255, y: 142, label: "三姊妹岩", sub: "Echo Point 峽谷", spotId: "d11-bluemountains" },
+            { num: 3, x: 120, y: 125, label: "Scenic World", sub: "三種刺激纜車", spotId: "d11-bluemountains" },
+            { num: 4, x: 465, y: 92, label: "蘿拉小鎮", sub: "Leura 漫步", spotId: "d11-bluemountains" }
           ],
           legBadges: [
-            { x: 545, y: 110, text: "🚆 Blue Mountains Line" }
+            { x: 525, y: 115, text: "🚐 KKday 專車接送" }
           ]
         },
         spots: [
           {
             id: "d11-bluemountains",
-            time: "全日一日遊",
+            time: "07:30~08:30 集合出發",
             category: "世界自然遺產一日遊",
-            statusBadge: "尚未訂票（待決定自由行或跟團）",
-            statusType: "pending",
+            statusBadge: "已訂好 KKday（中團・深度一日遊）",
+            statusType: "confirmed",
             icon: "fa-mountain",
-            title: "藍山一日遊：景觀世界（Scenic World）、三姊妹岩（Echo Point）、蘿拉小鎮（Leura）",
-            subtitle: "Blue Mountains Day Trip • 自由行 vs. 跟團一日遊完整攻略",
-            note: "💡 兩種玩法與購票比較：\n① 自由行：Central 站搭藍山線火車約 2 小時至 Katoomba 站，轉乘 686 公車或隨上隨下觀光巴士（Scenic World 一日套票約 $64–$70 AUD，建議提前網購免現場排隊）；\n② 跟團一日遊：KKday／Klook 含市區來回接送與纜車套票（約 $100–$150 AUD 起），12 月底旺季建議盡早預訂以免客滿！",
-            description: "距離雪梨市區約 2 小時車程的世界自然遺產！在回音谷（Echo Point）近距離欣賞壯闊的三姊妹岩與傑米遜山谷；在景觀世界（Scenic World）搭乘全球最陡峭的 52 度森林小火車、高空透明底纜車與叢林纜車；最後在如詩如畫的蘿拉花園小鎮（Leura）悠閒喝下午茶。",
-            hours: "Scenic World 每日 09:00 – 17:00",
-            highlights: "52 度傾斜森林礦車、高空玻璃纜車、三姊妹岩、蘿拉花園小鎮",
-            address: "Violet St & Cliff Dr, Katoomba NSW 2780, Australia",
-            mapQuery: "Scenic World Blue Mountains"
+            title: "KKday 藍山深度一日遊（中團・車去車回）：景觀世界、三姊妹岩、蘿拉小鎮",
+            subtitle: "集合地點：唐人街達令港富麗華酒店 (Furama Darling Harbour)",
+            note: "✅ 已訂好 KKday 藍山一日遊（中團 - 深度一日遊 車去車回）！\n⏰ 集合提醒：07:30~08:30 唐人街達令港富麗華酒店 (Furama Darling Harbour) 集合（請務必提前確認 KKday 憑證上的確切集合時間）。\n🔗 KKday 行程頁面：https://www.kkday.com/zh-tw/product/284545",
+            description: "搭乘舒適專車從雪梨市區直達世界自然遺產藍山國家公園！在回音谷（Echo Point）近距離欣賞壯闊的三姊妹岩與傑米遜山谷；在景觀世界（Scenic World）搭乘全球最陡峭的 52 度森林小火車、高空透明底纜車與叢林纜車；並漫步如詩如畫的蘿拉花園小鎮（Leura）。",
+            hours: "07:30~08:30 集合出發（依 KKday 憑證時間為準）",
+            highlights: "專車接送免轉車、52 度傾斜森林礦車、高空玻璃纜車、三姊妹岩、蘿拉花園小鎮",
+            address: "Furama Darling Harbour, 68 Harbour St, Haymarket NSW 2000, Australia",
+            mapQuery: "Furama Darling Harbour Sydney"
           }
         ]
       },
